@@ -77,10 +77,10 @@ exit_code=1
   ✓ ~/.hermes/profiles/den/memories/ directory exists
   ✓ MEMORY.md exists (529 chars)
   ✓ USER.md exists (345 chars)
-  ✓ ~/.hermes/profiles/den/state.db exists (3573 sessions)
+  ✓ ~/.hermes/profiles/den/state.db exists (3575 sessions)
     → state.db write-health probe skipped: store is held by a live writer and larger than 1 GB (run 'hermes doctor --fix' to probe it)
-    → state.db logical size 1.1 GB, 275,330 pages, 985 free, WAL 0 B
-    → 71,687 messages, 3,573 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 2633) serving profiles default, aroundit, den, omh-tui, pm, smd)
+    → state.db logical size 1.1 GB, 275,330 pages, 953 free, WAL 0 B
+    → 71,687 messages, 3,575 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 2633) serving profiles default, aroundit, den, omh-tui, pm, smd)
     → FTS tables: messages_fts, messages_fts_trigram
   ⚠ state.db is large (1.1 GB) (consider enabling sessions.auto_prune in config.yaml to bound growth; run 'hermes sessions optimize-storage' offline (with the host gateway stopped) to compact FTS storage)
   ✓ ~/.hermes/profiles/den/cron/ store is writable
@@ -95,11 +95,12 @@ exit_code=1
   ✓ Docker (optional)
   ✓ Node.js
   ✓ Chromium (/Users/insideden/.hermes/tools/chromium-1248/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing)
-  ⚠ Root npm package deps (1 critical, 0 high, 1 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+  ⚠ Root npm package deps (1 critical, 0 high, 2 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
     →   ^ runtime dependency tree; report/pin the fix in pnpm-lock.yaml — see #116774
-  ⚠ web workspace deps (1 critical, 2 high, 1 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+  ⚠ web workspace deps (1 critical, 2 high, 2 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
     →   ^ workspace audit includes runtime and build dependencies
-  ✓ ui-tui workspace deps (no known vulnerabilities)
+  ⚠ ui-tui workspace deps (0 critical, 1 high, 0 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+    →   ^ workspace audit includes runtime and build dependencies
 
 ◆ API Connectivity
   Running 44 connectivity checks in parallel…
@@ -164,15 +165,16 @@ exit_code=1
   ✓   smd: gateway running, gpt-6-sol
 
 ────────────────────────────────────────────────────────────
-  Found 7 issue(s) to address:
+  Found 8 issue(s) to address:
 
   1. Repair OpenAI SDK: Run `hermes pm repair`, then restart Hermes
   2. Repair the dashboard dependencies: `hermes pm repair`, then restart Hermes
   3. Run 'hermes setup' to configure API keys
   4. state.db is large — enable sessions.auto_prune in config.yaml and run 'hermes sessions optimize-storage' offline (gateway stopped)
   5. Run 'hermes setup' to configure missing API keys for full tool access
-  6. Root npm package has 2 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
-  7. web workspace has 4 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  6. Root npm package has 3 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  7. web workspace has 5 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  8. ui-tui workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
 
   Tip: run 'hermes doctor --fix' to auto-fix what's possible.
 
