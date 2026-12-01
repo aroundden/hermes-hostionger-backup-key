@@ -28,21 +28,21 @@ exit_code=0
     Skills:    content-operations-briefings, den-output-contract
     Script:    spc_social_watch_notify.py
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-11-30T09:40:16.688682+09:00  ok
+    Last run:  2026-12-01T09:39:12.419379+09:00  ok
     Dispatch:  on time (scheduled 2026-12-01T09:31:00+09:00)
-    Execution: running  950a1c9559a74a96b29d2481df760562
+    Execution: completed  950a1c9559a74a96b29d2481df760562
     ⚠ Last failure at 2026-11-17T09:39:20.661306+09:00: 신규 SPC 매거진·SNS 12건을 검토하고 5개 항목으로 요약했으나, 로컬 형식 검사에서 `length` 오류가 발생해 발송용 최종본을 확정하지 못했습니다. ACK는 실행하지 않았으며 다음 감지에서 재시도합니다. — recovered since
 
   d6df4f1599af [active]
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-01T09:45:00+09:00
+    Next run:  2026-12-01T10:45:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-01T09:30:57.294964+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-01T09:30:00+09:00)
-    Execution: completed  f598e0fb7e5246cc8cdddfa5310192d9
+    Last run:  2026-12-01T10:30:57.326448+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-01T10:30:00+09:00)
+    Execution: completed  1c4b8c27367b46579dcd7babbee148ed
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
