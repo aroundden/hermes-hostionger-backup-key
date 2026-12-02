@@ -77,10 +77,10 @@ exit_code=1
   ✓ ~/.hermes/profiles/den/memories/ directory exists
   ✓ MEMORY.md exists (529 chars)
   ✓ USER.md exists (345 chars)
-  ✓ ~/.hermes/profiles/den/state.db exists (3587 sessions)
+  ✓ ~/.hermes/profiles/den/state.db exists (3589 sessions)
     → state.db write-health probe skipped: store is held by a live writer and larger than 1 GB (run 'hermes doctor --fix' to probe it)
-    → state.db logical size 1.1 GB, 275,330 pages, 680 free, WAL 0 B
-    → 71,714 messages, 3,587 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 2633) serving profiles default, aroundit, den, omh-tui, pm, smd)
+    → state.db logical size 1.1 GB, 275,330 pages, 649 free, WAL 0 B
+    → 71,714 messages, 3,589 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 2633) serving profiles default, aroundit, den, omh-tui, pm, smd)
     → FTS tables: messages_fts, messages_fts_trigram
   ⚠ state.db is large (1.1 GB) (consider enabling sessions.auto_prune in config.yaml to bound growth; run 'hermes sessions optimize-storage' offline (with the host gateway stopped) to compact FTS storage)
   ✓ ~/.hermes/profiles/den/cron/ store is writable
