@@ -10,15 +10,15 @@ exit_code=0
     Name:      Spidey 자동 업무 관리
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-04T05:41:37.903879+09:00
+    Next run:  2026-12-04T06:46:49.017657+09:00
     Deliver:   slack:D0CF7MG3JRK:1793925663.905169
     Script:    spidey_scan.py
     Timezone:  Asia/Seoul
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
-    Last run:  2026-12-04T05:40:37.903879+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-04T05:39:37.882375+09:00)
-    Execution: completed  116e25981ed3488ab3af80ed83beb907
-    ⚠ Last failure at 2026-11-27T01:25:54.572733+09:00: GatewayUnavailableError: Gateway draining: update_paused — recovered since
+    Last run:  2026-12-04T06:43:46.801909+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-04T06:44:46.801909+09:00)
+    Execution: claimed  287302649d7e49a9866ca972cddc981b
+    ⚠ Last failure at 2026-12-04T06:39:41.134748+09:00: ImportError: cannot import name 'system_tool' from 'hermes_platform.resolver' (/Users/insideden/.hermes/hermes-agent/he… — recovered since
 
   255d5cdcc227 [active]
     Name:      Spidey 주말 자동화·반복 교정 제안
@@ -32,3 +32,4 @@ exit_code=0
     Last run:  2026-11-29T09:01:30.924771+09:00  ok
     Dispatch:  on time (scheduled 2026-11-29T09:00:00+09:00)
 
+the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)

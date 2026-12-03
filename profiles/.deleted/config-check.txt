@@ -1,5 +1,6 @@
 $ /Users/insideden/.hermes/hermes-agent/venv/bin/hermes -p .deleted config check
 exit_code=2
 
+the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
 Error: '.deleted' is not a valid profile name. Use lowercase letters, numbers, '-' or '_', starting with a letter or number, up to 64 characters (for example: deleted). Then run `hermes profile create deleted`.
 Run `hermes profile list` to see your profiles.

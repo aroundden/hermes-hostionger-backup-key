@@ -320,40 +320,6 @@ exit_code=0
 │                 │             │         │ hooks — no      │                  │
 │                 │             │         │ agent action    │                  │
 │                 │             │         │ required.       │                  │
-│ google_meet     │ not enabled │ 0.2.0   │ Join a Google   │ bundled          │
-│                 │             │         │ Meet call,      │                  │
-│                 │             │         │ transcribe live │                  │
-│                 │             │         │ captions, speak │                  │
-│                 │             │         │ in realtime,    │                  │
-│                 │             │         │ and follow up   │                  │
-│                 │             │         │ afterwards. v1  │                  │
-│                 │             │         │ transcribe-only │                  │
-│                 │             │         │ is the default; │                  │
-│                 │             │         │ v2 realtime     │                  │
-│                 │             │         │ duplex audio    │                  │
-│                 │             │         │ via OpenAI      │                  │
-│                 │             │         │ Realtime +      │                  │
-│                 │             │         │ BlackHole/Puls… │                  │
-│                 │             │         │ ships with      │                  │
-│                 │             │         │ mode='realtime… │                  │
-│                 │             │         │ v3 remote node  │                  │
-│                 │             │         │ host lets the   │                  │
-│                 │             │         │ bot run on a    │                  │
-│                 │             │         │ different       │                  │
-│                 │             │         │ machine than    │                  │
-│                 │             │         │ the gateway     │                  │
-│                 │             │         │ (gateway on     │                  │
-│                 │             │         │ Linux,          │                  │
-│                 │             │         │ Chrome+signed-… │                  │
-│                 │             │         │ profile on the  │                  │
-│                 │             │         │ user's Mac).    │                  │
-│                 │             │         │ Explicit-by-de… │                  │
-│                 │             │         │ only joins      │                  │
-│                 │             │         │ meet.google.com │                  │
-│                 │             │         │ URLs passed in  │                  │
-│                 │             │         │ — no calendar   │                  │
-│                 │             │         │ scanning, no    │                  │
-│                 │             │         │ auto-dial.      │                  │
 │ deepinfra       │ enabled     │ 1.0.0   │ DeepInfra image │ bundled          │
 │                 │             │         │ generation      │                  │
 │                 │             │         │ backend (FLUX,  │                  │
@@ -605,31 +571,6 @@ exit_code=0
 │                 │             │         │ bundled HTTP    │                  │
 │                 │             │         │ client.         │                  │
 │                 │             │         │                 │                  │
-│ dingtalk-platf… │ enabled     │ 1.0.0   │ DingTalk        │ bundled          │
-│                 │             │         │ gateway adapter │                  │
-│                 │             │         │ for Hermes      │                  │
-│                 │             │         │ Agent. Connects │                  │
-│                 │             │         │ to DingTalk via │                  │
-│                 │             │         │ the             │                  │
-│                 │             │         │ dingtalk-stream │                  │
-│                 │             │         │ SDK (Stream     │                  │
-│                 │             │         │ Mode) and       │                  │
-│                 │             │         │ relays messages │                  │
-│                 │             │         │ between         │                  │
-│                 │             │         │ DingTalk chats  │                  │
-│                 │             │         │ and the Hermes  │                  │
-│                 │             │         │ agent. Supports │                  │
-│                 │             │         │ text, images,   │                  │
-│                 │             │         │ audio, video,   │                  │
-│                 │             │         │ rich text,      │                  │
-│                 │             │         │ files, group    │                  │
-│                 │             │         │ @mention        │                  │
-│                 │             │         │ gating,         │                  │
-│                 │             │         │ free-response   │                  │
-│                 │             │         │ chats, and      │                  │
-│                 │             │         │ per-user        │                  │
-│                 │             │         │ allowlists.     │                  │
-│                 │             │         │                 │                  │
 │ discord-platfo… │ enabled     │ 1.0.0   │ Discord gateway │ bundled          │
 │                 │             │         │ adapter for     │                  │
 │                 │             │         │ Hermes Agent.   │                  │
@@ -664,35 +605,6 @@ exit_code=0
 │                 │             │         │ email threads   │                  │
 │                 │             │         │ to and from the │                  │
 │                 │             │         │ Hermes agent.   │                  │
-│                 │             │         │                 │                  │
-│ feishu-platform │ enabled     │ 1.0.0   │ Feishu / Lark   │ bundled          │
-│                 │             │         │ gateway adapter │                  │
-│                 │             │         │ for Hermes      │                  │
-│                 │             │         │ Agent. Connects │                  │
-│                 │             │         │ to Feishu       │                  │
-│                 │             │         │ (China) or Lark │                  │
-│                 │             │         │ (International) │                  │
-│                 │             │         │ via the         │                  │
-│                 │             │         │ official        │                  │
-│                 │             │         │ lark-oapi SDK   │                  │
-│                 │             │         │ over WebSocket  │                  │
-│                 │             │         │ or webhook and  │                  │
-│                 │             │         │ relays messages │                  │
-│                 │             │         │ between         │                  │
-│                 │             │         │ Feishu/Lark     │                  │
-│                 │             │         │ chats and the   │                  │
-│                 │             │         │ Hermes agent.   │                  │
-│                 │             │         │ Supports text,  │                  │
-│                 │             │         │ images, video,  │                  │
-│                 │             │         │ voice,          │                  │
-│                 │             │         │ documents,      │                  │
-│                 │             │         │ threads, DM     │                  │
-│                 │             │         │ pairing, group  │                  │
-│                 │             │         │ @mention        │                  │
-│                 │             │         │ gating, drive   │                  │
-│                 │             │         │ comment events, │                  │
-│                 │             │         │ and meeting     │                  │
-│                 │             │         │ invites.        │                  │
 │                 │             │         │                 │                  │
 │ google_chat-pl… │ enabled     │ 1.0.0   │ Google Chat     │ bundled          │
 │                 │             │         │ gateway adapter │                  │
@@ -933,17 +845,6 @@ exit_code=0
 │                 │             │         │ started without │                  │
 │                 │             │         │ a paid plan.    │                  │
 │                 │             │         │                 │                  │
-│ qqbot-platform  │ enabled     │ 1.0.0   │ QQ Bot gateway  │ bundled          │
-│                 │             │         │ adapter         │                  │
-│                 │             │         │ (Official QQ    │                  │
-│                 │             │         │ Bot API v2).    │                  │
-│                 │             │         │ WebSocket       │                  │
-│                 │             │         │ gateway for     │                  │
-│                 │             │         │ inbound events, │                  │
-│                 │             │         │ REST for        │                  │
-│                 │             │         │ outbound text   │                  │
-│                 │             │         │ and media.      │                  │
-│                 │             │         │                 │                  │
 │ raft-platform   │ enabled     │ 1.0.0   │ Raft gateway    │ bundled          │
 │                 │             │         │ adapter for     │                  │
 │                 │             │         │ Hermes Agent.   │                  │
@@ -1116,53 +1017,6 @@ exit_code=0
 │                 │             │         │ per-user/chat   │                  │
 │                 │             │         │ allowlists.     │                  │
 │                 │             │         │                 │                  │
-│ wecom-platform  │ enabled     │ 1.0.0   │ WeCom /         │ bundled          │
-│                 │             │         │ Enterprise      │                  │
-│                 │             │         │ WeChat gateway  │                  │
-│                 │             │         │ adapter for     │                  │
-│                 │             │         │ Hermes Agent.   │                  │
-│                 │             │         │ Registers two   │                  │
-│                 │             │         │ platforms:      │                  │
-│                 │             │         │ ``wecom``       │                  │
-│                 │             │         │ (Smart Robot    │                  │
-│                 │             │         │ over WebSocket) │                  │
-│                 │             │         │ and             │                  │
-│                 │             │         │ ``wecom_callba… │                  │
-│                 │             │         │ (self-built     │                  │
-│                 │             │         │ apps over an    │                  │
-│                 │             │         │ HTTP callback   │                  │
-│                 │             │         │ endpoint with   │                  │
-│                 │             │         │ AES message     │                  │
-│                 │             │         │ crypto). Relays │                  │
-│                 │             │         │ messages        │                  │
-│                 │             │         │ between WeCom   │                  │
-│                 │             │         │ chats and the   │                  │
-│                 │             │         │ Hermes agent.   │                  │
-│                 │             │         │                 │                  │
-│ weixin-platform │ enabled     │ 1.0.0   │ Weixin          │ bundled          │
-│                 │             │         │ (personal       │                  │
-│                 │             │         │ WeChat) gateway │                  │
-│                 │             │         │ adapter for     │                  │
-│                 │             │         │ Hermes Agent    │                  │
-│                 │             │         │ over Tencent's  │                  │
-│                 │             │         │ iLink Bot API.  │                  │
-│                 │             │         │ Long-polls      │                  │
-│                 │             │         │ getupdates for  │                  │
-│                 │             │         │ inbound         │                  │
-│                 │             │         │ messages,       │                  │
-│                 │             │         │ echoes each     │                  │
-│                 │             │         │ peer's          │                  │
-│                 │             │         │ context_token   │                  │
-│                 │             │         │ on replies, and │                  │
-│                 │             │         │ moves media     │                  │
-│                 │             │         │ through the     │                  │
-│                 │             │         │ AES-128-ECB     │                  │
-│                 │             │         │ encrypted CDN.  │                  │
-│                 │             │         │ `hermes gateway │                  │
-│                 │             │         │ setup` performs │                  │
-│                 │             │         │ the iLink QR    │                  │
-│                 │             │         │ login.          │                  │
-│                 │             │         │                 │                  │
 │ whatsapp-platf… │ enabled     │ 1.0.0   │ WhatsApp        │ bundled          │
 │                 │             │         │ gateway adapter │                  │
 │                 │             │         │ for Hermes      │                  │
@@ -1255,17 +1109,6 @@ exit_code=0
 │                 │             │         │ next turn so it │                  │
 │                 │             │         │ can             │                  │
 │                 │             │         │ self-correct.   │                  │
-│ teams_pipeline  │ not enabled │ 0.1.0   │ Microsoft Teams │ bundled          │
-│                 │             │         │ meeting         │                  │
-│                 │             │         │ pipeline plugin │                  │
-│                 │             │         │ with durable    │                  │
-│                 │             │         │ runtime state   │                  │
-│                 │             │         │ and operator    │                  │
-│                 │             │         │ CLI flows for   │                  │
-│                 │             │         │ Graph-backed    │                  │
-│                 │             │         │ transcript-fir… │                  │
-│                 │             │         │ meeting         │                  │
-│                 │             │         │ summaries.      │                  │
 │ deepinfra       │ enabled     │ 1.0.0   │ DeepInfra video │ bundled          │
 │                 │             │         │ generation      │                  │
 │                 │             │         │ (text-to-video  │                  │
@@ -1509,3 +1352,4 @@ Compact view: hermes plugins list --plain --no-bundled
 Interactive toggle: hermes plugins
 Enable/disable: hermes plugins enable/disable <name>
 Plugins are opt-in by default — only 'enabled' plugins load.
+the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)

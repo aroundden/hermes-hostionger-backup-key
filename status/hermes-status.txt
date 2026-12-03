@@ -1,5 +1,6 @@
 $ /Users/insideden/.hermes/hermes-agent/venv/bin/hermes status --all
-exit_code=0
+exit_code=124
+timed_out_after=30s
 
 
 ┌─────────────────────────────────────────────────────────┐
@@ -44,9 +45,9 @@ exit_code=0
   OpenAI Codex  ✓ logged in
     Auth file:  /Users/insideden/.hermes/profiles/den/auth.json
     Refreshed: <REDACTED>
-  Qwen OAuth    ✗ not logged in (run: qwen auth qwen-oauth)
+  Qwen OAuth    ✗ not logged in (run: hermes model)
     Auth file:  /Users/insideden/.qwen/oauth_creds.json
-    Error:      Qwen CLI credentials not found. Run 'qwen auth qwen-oauth' first.
+    Error:      Qwen CLI credentials not found. Qwen OAuth was discontinued on 2026-04-15 and current Qwen CLI no longer creates ~/.qwen/oauth_creds.json. Pick an API-key provider in `hermes model` instead: Alibaba Cloud (Token Plan), Alibaba Cloud (Coding Plan) or Qwen Cloud.
   MiniMax OAuth  ✗ not logged in (run: hermes auth add minimax-oauth)
   xAI OAuth     ✗ not logged in (run: hermes auth add xai-oauth)
     Auth file:  /Users/insideden/.hermes/profiles/den/auth.json
@@ -65,44 +66,4 @@ exit_code=0
   Sudo:         ✗ disabled
 
 ◆ Messaging Platforms
-  A2A           ✗ not configured
-  BlueBubbles (iMessage)  ✗ not configured
-  Buzz          ✗ not configured
-  DingTalk      ✗ not configured
-  Discord       ✗ not configured
-  Email         ✗ not configured
-  Feishu / Lark  ✗ not configured
-  Google Chat   ✗ not configured
-  iMessage via Photon  ✗ not configured
-  IRC           ✗ not configured
-  LINE          ✗ not configured
-  Matrix        ✗ not configured
-  Mattermost    ✗ not configured
-  Microsoft Teams  ✗ not configured
-  ntfy          ✗ not configured
-  QQ Bot        ✗ not configured
-  Raft          ✗ not configured
-  Signal        ✗ not configured
-  SimpleX Chat  ✗ not configured
-  Slack         ✓ configured (home: C0BM6HMVDQB)
-  SMS (Twilio)  ✗ not configured
-  Telegram      ✗ not configured
-  Weixin / WeChat  ✗ not configured
-  WhatsApp      ✗ not configured
-  WhatsApp Business (Cloud)  ✗ not configured
-
-◆ Gateway Service
-  Status:       ✓ running (via the default-profile multiplexer)
-  Manage with:  hermes gateway status   # from the default profile
-
-◆ Scheduled Jobs
-  Jobs:         7 active, 9 total
-
-◆ Sessions
-  Active:       149 session(s)
-  Last activity:      11h ago
-
-────────────────────────────────────────────────────────────
-  Run 'hermes doctor' for detailed diagnostics
-  Run 'hermes setup' to configure
-
+the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
