@@ -47,12 +47,12 @@ exit_code=0
     Name:      세상모든이야기 마나미 출연·댓글 초안 모니터링
     Schedule:  every 360m
     Repeat:    ∞
-    Next run:  2026-12-05T12:53:25.063292+09:00
+    Next run:  2026-12-05T18:54:25.218889+09:00
     Deliver:   origin
     Skills:    aside-browser-operations, den-output-contract, manami-youtube-monitoring
-    Last run:  2026-12-05T06:53:25.063292+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-05T06:52:25.213279+09:00)
-    Execution: completed  6d247d8c1b214155bfb1747e3c016f3d
+    Last run:  2026-12-05T12:54:25.218889+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-05T12:53:25.063292+09:00)
+    Execution: completed  a10b3fbff28d44a68a3ecb411d22d1ff
     ⚠ Last failure at 2026-11-08T10:38:07.857010+09:00: RuntimeError: Codex token refresh failed: Could not validate your refresh token. Please try signing in again. Run `herm… — recovered since
 
   7b42d002665a [paused]
@@ -67,14 +67,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-05T12:20:00+09:00
+    Next run:  2026-12-05T13:21:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-05T12:19:44.902680+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-05T12:19:00+09:00)
-    Execution: completed  687485c788a649028713f7e9cd431e8c
+    Last run:  2026-12-05T13:20:44.922206+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-05T13:20:00+09:00)
+    Execution: completed  218c67634f854adf9319b645af0f89fe
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
