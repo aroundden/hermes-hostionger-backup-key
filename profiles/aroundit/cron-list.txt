@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-07T03:12:16.369149+09:00
+    Next run:  2026-12-07T04:08:42.205661+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-07T02:42:11.789394+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-07T02:57:11.789394+09:00)
-    Execution: running  45a788a2ef7d438db7f68a8416171dc3
+    Last run:  2026-12-07T03:53:42.205661+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-07T03:50:30.179953+09:00)
+    Execution: completed  83f2fe90f2d846eb8303fde51817abf9
     ⚠ Last failure at 2026-12-06T09:34:00.204496+09:00: RuntimeError: HTTP 401: Claude Code is installed but has no usable login in the environment Hermes runs it in. Run `cla… — recovered since
 
   a4642e1093eb [active]
@@ -67,14 +67,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-07T02:59:00+09:00
+    Next run:  2026-12-07T04:00:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-07T02:58:18.103632+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-07T02:58:00+09:00)
-    Execution: completed  5f484b010a2641b8848b552e5a25be29
+    Last run:  2026-12-07T03:59:17.441629+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-07T03:59:00+09:00)
+    Execution: completed  0999c11c0f9a439d98ed5f6ab4d07cfd
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]

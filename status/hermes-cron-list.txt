@@ -10,28 +10,28 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2026-12-07T03:58:16.458214+09:00
+    Next run:  2026-12-07T04:59:16.425840+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-07T01:58:00.786242+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-07T02:58:00.786242+09:00)
-    Execution: running  e4ea1ff9f92347bd96e90434cc849307
+    Last run:  2026-12-07T02:59:08.785144+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-07T03:59:08.785144+09:00)
+    Execution: running  8e98ad9339ac4d2b97c4ff77468c1bc2
     ⚠ Last failure at 2026-10-23T03:50:58.067354+09:00: Script exited with code 4 — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2026-12-07T03:05:18.197098+09:00
+    Next run:  2026-12-07T04:07:18.234396+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2026-12-07T02:35:18.197098+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-07T02:34:18.109993+09:00)
-    Execution: completed  864c1183fa67416285f4bd0a97cd7461
+    Last run:  2026-12-07T03:37:18.234396+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-07T03:36:18.269508+09:00)
+    Execution: completed  b2945dfa8d004020b7253cfdf02002fb
     ⚠ Last failure at 2026-11-11T22:00:32.448410+09:00: Script exited with code 1 — recovered since
 
   72963b1a5e65 [active]
@@ -96,12 +96,12 @@ exit_code=0
     Name:      에이닷 노트 새 항목 → 5_den + MarkMe 기본함
     Schedule:  every 10m
     Repeat:    ∞
-    Next run:  2026-12-07T02:58:16.647026+09:00
+    Next run:  2026-12-07T04:04:16.757723+09:00
     Deliver:   slack:C0BM6HMVDQB
     Script:    adot_note_watch.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-07T02:48:16.647026+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-07T02:47:16.749006+09:00)
-    Execution: completed  01a178bb53184184a4d34b3b0a53b567
+    Last run:  2026-12-07T03:54:16.757723+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-07T03:53:16.735925+09:00)
+    Execution: completed  d7054e32db2544469469b6d3918994de
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
