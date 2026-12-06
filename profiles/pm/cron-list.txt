@@ -10,26 +10,27 @@ exit_code=0
     Name:      Spidey 자동 업무 관리
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-06T08:40:44.213542+09:00
+    Next run:  2026-12-06T09:40:44.525296+09:00
     Deliver:   slack:D0CF7MG3JRK:1793925663.905169
     Script:    spidey_scan.py
     Timezone:  Asia/Seoul
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
-    Last run:  2026-12-06T08:39:44.213542+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-06T08:38:44.312400+09:00)
-    Execution: completed  2f0a24117bc643bd9f8ac72964b0cd72
+    Last run:  2026-12-06T09:39:44.525296+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-06T09:38:44.561064+09:00)
+    Execution: completed  4ded2bca27604ba5bb67ced37f35f34f
     ⚠ Last failure at 2026-12-04T06:39:41.134748+09:00: ImportError: cannot import name 'system_tool' from 'hermes_platform.resolver' (/Users/insideden/.hermes/hermes-agent/he… — recovered since
 
   255d5cdcc227 [active]
     Name:      Spidey 주말 자동화·반복 교정 제안
     Schedule:  0 9 * * 0
     Repeat:    ∞
-    Next run:  2026-12-06T09:00:00+09:00
+    Next run:  2026-12-13T09:00:00+09:00
     Deliver:   slack:D0CF7MG3JRK:1793925663.905169
     Skills:    pm-worker-supervision
     Timezone:  Asia/Seoul
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
-    Last run:  2026-11-29T09:01:30.924771+09:00  ok
-    Dispatch:  on time (scheduled 2026-11-29T09:00:00+09:00)
+    Last run:  2026-12-06T09:01:59.193272+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-06T09:00:00+09:00)
+    Execution: completed  9bab0dee95e84104bf7ab7ede5bb7ecf
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
