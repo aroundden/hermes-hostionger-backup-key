@@ -340,6 +340,7 @@ timezone: Asia/Seoul
 plugins:
   enabled:
     - claude-subscription-directsdk-experimental
+    - hermes-mobile-app-connector
     - omh
   entries:
     omh:
@@ -350,3 +351,5 @@ sessions:
   auto_prune: false
 auth:
   adopt_external_logins: false
+_default_plugins_installed:
+  - hermes-mobile-app-connector

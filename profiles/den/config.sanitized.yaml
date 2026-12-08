@@ -425,8 +425,9 @@ timezone: Asia/Seoul
 
 plugins:
   enabled:
-    - herdr-agent-state
     - claude-subscription-directsdk-experimental
+    - herdr-agent-state
+    - hermes-mobile-app-connector
     - omh
   entries:
     omh:
@@ -443,3 +444,5 @@ sessions:
   auto_prune: false
 auth:
   adopt_external_logins: false
+_default_plugins_installed:
+  - hermes-mobile-app-connector

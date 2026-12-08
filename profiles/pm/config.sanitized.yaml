@@ -341,6 +341,7 @@ desktop:
 plugins:
   enabled:
     - claude-subscription-directsdk-experimental
+    - hermes-mobile-app-connector
     - homeassistant
     - omh
   entries:
@@ -430,3 +431,5 @@ platforms:
   slack:
     typing_indicator: true
     typing_status_text: 작업 중…
+_default_plugins_installed:
+  - hermes-mobile-app-connector

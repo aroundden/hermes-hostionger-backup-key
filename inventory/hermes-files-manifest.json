@@ -1,6 +1,6 @@
 {
   "note": "Slim manifest: key Hermes configuration/extension files only; excludes source checkout, logs, sessions, DBs, token/auth files, venv/node_modules.",
-  "count": 55906,
+  "count": 56214,
   "files": [
     {
       "path": "SOUL.md",
@@ -9,8 +9,8 @@
     },
     {
       "path": "config.yaml",
-      "size": 11180,
-      "mtime": 1796540009
+      "size": 11274,
+      "mtime": 1796702998
     },
     {
       "path": "cron/.DS_Store",
@@ -85,7 +85,7 @@
     {
       "path": "cron/.tick.lock",
       "size": 0,
-      "mtime": 1796700916
+      "mtime": 1796704576
     },
     {
       "path": "cron/dispatch_held.json",
@@ -1134,13 +1134,13 @@
     },
     {
       "path": "cron/ticker_heartbeat",
-      "size": 22,
-      "mtime": 1796700916
+      "size": 23,
+      "mtime": 1796704576
     },
     {
       "path": "cron/ticker_last_success",
-      "size": 17,
-      "mtime": 1796700916
+      "size": 18,
+      "mtime": 1796704576
     },
     {
       "path": "cron/usage_audit.jsonl",
@@ -1154,13 +1154,13 @@
     },
     {
       "path": "plugins/.install-metadata.json",
-      "size": 962,
-      "mtime": 1794103358
+      "size": 1463,
+      "mtime": 1796702995
     },
     {
       "path": "plugins/.install-metadata.json.lock",
       "size": 0,
-      "mtime": 1794103358
+      "mtime": 1796702995
     },
     {
       "path": "plugins/claude-subscription-directsdk-experimental/.gitignore",
@@ -1471,6 +1471,251 @@
       "path": "plugins/hermes-achievements/state.json",
       "size": 1214,
       "mtime": 1784322070
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/.hermes-catalog.json",
+      "size": 238,
+      "mtime": 1796702995
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/README.md",
+      "size": 16501,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/__init__.py",
+      "size": 622,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/dashboard/device_api.py",
+      "size": 5713,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/dashboard/manifest.json",
+      "size": 247,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/dashboard/pair_api.py",
+      "size": 9612,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/dashboard/plugin_api.py",
+      "size": 1183,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/dashboard/push_api.py",
+      "size": 6500,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/device/__init__.py",
+      "size": 27246,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/device/bridge.py",
+      "size": 34017,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/device/continuation.py",
+      "size": 4946,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/legacy.py",
+      "size": 6356,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/openapi.yaml",
+      "size": 23661,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/plugin.yaml",
+      "size": 1559,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/push/__init__.py",
+      "size": 53,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/push/activity.py",
+      "size": 19068,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/push/adapter.py",
+      "size": 78487,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/push/pairing.py",
+      "size": 22214,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/push/privacy.py",
+      "size": 7960,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/pyproject.toml",
+      "size": 455,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/pytest.ini",
+      "size": 61,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/conftest.py",
+      "size": 1907,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/push_plugin.py",
+      "size": 5624,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_access_refresh.py",
+      "size": 9932,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_bridge.py",
+      "size": 25360,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_continuation.py",
+      "size": 9595,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_device_cron_gate.py",
+      "size": 7758,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_device_gating.py",
+      "size": 10104,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_hermes_profiles.py",
+      "size": 7251,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_hermes_turn_hooks.py",
+      "size": 26024,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_legacy_handover.py",
+      "size": 18382,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_legacy_plugins.py",
+      "size": 14336,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_live_activity.py",
+      "size": 23616,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_live_activity_installs.py",
+      "size": 3171,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_pair_api.py",
+      "size": 82545,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_profiles.py",
+      "size": 8051,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_delivery.py",
+      "size": 18279,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_desktop_presence.py",
+      "size": 63459,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_gateway_prompts.py",
+      "size": 28091,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_notification_payloads.py",
+      "size": 46622,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_notification_text.py",
+      "size": 5259,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_privacy.py",
+      "size": 5431,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_silent_sessions.py",
+      "size": 11353,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_silent_sessions_profiles.py",
+      "size": 5207,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_push_webhook_seam.py",
+      "size": 4917,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_relay_redirects.py",
+      "size": 7167,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_reminders.py",
+      "size": 9819,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_wake.py",
+      "size": 3496,
+      "mtime": 1796702993
+    },
+    {
+      "path": "plugins/hermes-mobile-app-connector/tests/test_windows_locks.py",
+      "size": 2836,
+      "mtime": 1796702993
     },
     {
       "path": "plugins/homeassistant/.gitignore",
@@ -5900,7 +6145,7 @@
     {
       "path": "profiles/aroundit/.mcp-discovery.lock",
       "size": 0,
-      "mtime": 1796700497
+      "mtime": 1796704157
     },
     {
       "path": "profiles/aroundit/.skills_prompt_snapshot.json",
@@ -6290,7 +6535,7 @@
     {
       "path": "profiles/aroundit/auth.lock",
       "size": 0,
-      "mtime": 1796700705
+      "mtime": 1796704375
     },
     {
       "path": "profiles/aroundit/automation/kmong/validation.md",
@@ -10480,7 +10725,7 @@
     {
       "path": "profiles/aroundit/cache/oauth_heal_clean.json",
       "size": 1332,
-      "mtime": 1796700705
+      "mtime": 1796704375
     },
     {
       "path": "profiles/aroundit/cache/openrouter_curated_catalog.json",
@@ -10494,8 +10739,13 @@
     },
     {
       "path": "profiles/aroundit/cache/plugin-catalog.json",
-      "size": 5949398,
-      "mtime": 1796679829
+      "size": 5950641,
+      "mtime": 1796702998
+    },
+    {
+      "path": "profiles/aroundit/cache/plugin-update-locks/hermes-mobile-app-connector.lock",
+      "size": 0,
+      "mtime": 1796703000
     },
     {
       "path": "profiles/aroundit/cache/plugin_toolset_keys.json",
@@ -13223,6 +13473,11 @@
       "mtime": 1796621788
     },
     {
+      "path": "profiles/aroundit/cache/scratch/detail1208.py",
+      "size": 609,
+      "mtime": 1796704391
+    },
+    {
       "path": "profiles/aroundit/cache/scratch/detail_dec06.py",
       "size": 516,
       "mtime": 1796534129
@@ -13241,6 +13496,11 @@
       "path": "profiles/aroundit/cache/scratch/end_arrival.py",
       "size": 485,
       "mtime": 1796616095
+    },
+    {
+      "path": "profiles/aroundit/cache/scratch/end_mail1208.py",
+      "size": 1038,
+      "mtime": 1796704623
     },
     {
       "path": "profiles/aroundit/cache/scratch/end_read.py",
@@ -13296,6 +13556,11 @@
       "path": "profiles/aroundit/cache/scratch/finish_dec08_0424.py",
       "size": 2376,
       "mtime": 1796671837
+    },
+    {
+      "path": "profiles/aroundit/cache/scratch/finish_mail1208.py",
+      "size": 3688,
+      "mtime": 1796704602
     },
     {
       "path": "profiles/aroundit/cache/scratch/finish_mail_1208.py",
@@ -13598,6 +13863,11 @@
       "mtime": 1796526449
     },
     {
+      "path": "profiles/aroundit/cache/scratch/inspect_mail1208.py",
+      "size": 1362,
+      "mtime": 1796704370
+    },
+    {
       "path": "profiles/aroundit/cache/scratch/inspect_mail_0853.py",
       "size": 1078,
       "mtime": 1796601303
@@ -13706,6 +13976,11 @@
       "path": "profiles/aroundit/cache/scratch/mail_scan.py",
       "size": 1123,
       "mtime": 1796517747
+    },
+    {
+      "path": "profiles/aroundit/cache/scratch/mailreview1208.json",
+      "size": 151054,
+      "mtime": 1796704375
     },
     {
       "path": "profiles/aroundit/cache/scratch/mjs_1609.py",
@@ -18374,8 +18649,8 @@
     },
     {
       "path": "profiles/aroundit/config.yaml",
-      "size": 8248,
-      "mtime": 1796539999
+      "size": 8342,
+      "mtime": 1796703003
     },
     {
       "path": "profiles/aroundit/config.yaml.bak-20261114T130337Z",
@@ -18390,7 +18665,7 @@
     {
       "path": "profiles/aroundit/context_length_cache.yaml.lock",
       "size": 0,
-      "mtime": 1796697978
+      "mtime": 1796701698
     },
     {
       "path": "profiles/aroundit/cron/.fire-17f96a21592656b383e092aa614b516b.lock",
@@ -18490,7 +18765,12 @@
     {
       "path": "profiles/aroundit/cron/.tick.lock",
       "size": 0,
-      "mtime": 1796700916
+      "mtime": 1796704576
+    },
+    {
+      "path": "profiles/aroundit/cron/admissions/0bbcfcd0d1a7618836ff4e82c4b8674675fded4ddb598dc11d5f3ced788c3a8f.json",
+      "size": 297,
+      "mtime": 1796704156
     },
     {
       "path": "profiles/aroundit/cron/catch_up_occurrences",
@@ -18500,7 +18780,7 @@
     {
       "path": "profiles/aroundit/cron/deliveries.db",
       "size": 851968,
-      "mtime": 1796699574
+      "mtime": 1796703250
     },
     {
       "path": "profiles/aroundit/cron/dispatch_held.json",
@@ -18510,12 +18790,12 @@
     {
       "path": "profiles/aroundit/cron/executions.db",
       "size": 1093632,
-      "mtime": 1796700917
+      "mtime": 1796704584
     },
     {
       "path": "profiles/aroundit/cron/jobs.json",
-      "size": 52144,
-      "mtime": 1796700917
+      "size": 52281,
+      "mtime": 1796704577
     },
     {
       "path": "profiles/aroundit/cron/jobs.json.pre-claude-20261108",
@@ -18538,254 +18818,254 @@
       "mtime": 1786855756
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-46-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-47-17.md",
       "size": 176,
-      "mtime": 1796697977
+      "mtime": 1796701637
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-47-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-48-17.md",
       "size": 176,
-      "mtime": 1796698037
+      "mtime": 1796701697
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-48-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-49-17.md",
       "size": 176,
-      "mtime": 1796698097
+      "mtime": 1796701757
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-49-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-50-18.md",
       "size": 176,
-      "mtime": 1796698157
+      "mtime": 1796701818
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-50-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-51-18.md",
       "size": 176,
-      "mtime": 1796698217
+      "mtime": 1796701878
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-51-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-52-17.md",
       "size": 176,
-      "mtime": 1796698277
+      "mtime": 1796701937
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-52-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-53-17.md",
       "size": 176,
-      "mtime": 1796698337
+      "mtime": 1796701997
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-53-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-54-17.md",
       "size": 176,
-      "mtime": 1796698397
+      "mtime": 1796702057
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-54-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-55-17.md",
       "size": 176,
-      "mtime": 1796698457
+      "mtime": 1796702117
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-55-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-56-17.md",
       "size": 176,
-      "mtime": 1796698517
+      "mtime": 1796702177
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-56-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-57-18.md",
       "size": 176,
-      "mtime": 1796698577
+      "mtime": 1796702238
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-57-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-58-17.md",
       "size": 176,
-      "mtime": 1796698637
+      "mtime": 1796702297
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-58-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-59-17.md",
       "size": 176,
-      "mtime": 1796698697
+      "mtime": 1796702357
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_11-59-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-00-17.md",
       "size": 176,
-      "mtime": 1796698757
+      "mtime": 1796702417
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-00-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-01-17.md",
       "size": 176,
-      "mtime": 1796698817
+      "mtime": 1796702477
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-01-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-02-17.md",
       "size": 176,
-      "mtime": 1796698877
+      "mtime": 1796702537
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-02-19.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-03-17.md",
       "size": 176,
-      "mtime": 1796698939
+      "mtime": 1796702597
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-03-18.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-04-18.md",
       "size": 176,
-      "mtime": 1796698998
+      "mtime": 1796702658
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-04-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-05-17.md",
       "size": 176,
-      "mtime": 1796699057
+      "mtime": 1796702717
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-05-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-06-18.md",
       "size": 176,
-      "mtime": 1796699117
+      "mtime": 1796702778
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-06-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-07-17.md",
       "size": 176,
-      "mtime": 1796699177
+      "mtime": 1796702837
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-07-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-08-19.md",
       "size": 176,
-      "mtime": 1796699237
+      "mtime": 1796702899
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-08-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-09-17.md",
       "size": 176,
-      "mtime": 1796699297
+      "mtime": 1796702957
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-09-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-10-17.md",
       "size": 176,
-      "mtime": 1796699357
+      "mtime": 1796703017
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-10-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-11-17.md",
       "size": 176,
-      "mtime": 1796699417
+      "mtime": 1796703077
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-11-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-12-19.md",
       "size": 176,
-      "mtime": 1796699477
+      "mtime": 1796703139
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-12-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-13-17.md",
       "size": 176,
-      "mtime": 1796699537
+      "mtime": 1796703197
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-13-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-14-19.md",
       "size": 176,
-      "mtime": 1796699597
+      "mtime": 1796703259
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-14-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-15-18.md",
       "size": 176,
-      "mtime": 1796699657
+      "mtime": 1796703318
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-15-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-16-17.md",
       "size": 176,
-      "mtime": 1796699717
+      "mtime": 1796703377
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-16-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-17-18.md",
       "size": 176,
-      "mtime": 1796699777
+      "mtime": 1796703438
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-17-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-18-17.md",
       "size": 176,
-      "mtime": 1796699837
+      "mtime": 1796703497
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-18-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-19-17.md",
       "size": 176,
-      "mtime": 1796699897
+      "mtime": 1796703557
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-19-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-20-18.md",
       "size": 176,
-      "mtime": 1796699957
+      "mtime": 1796703618
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-20-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-21-18.md",
       "size": 176,
-      "mtime": 1796700017
+      "mtime": 1796703678
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-21-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-22-17.md",
       "size": 176,
-      "mtime": 1796700077
+      "mtime": 1796703737
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-22-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-23-17.md",
       "size": 176,
-      "mtime": 1796700137
+      "mtime": 1796703797
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-23-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-24-17.md",
       "size": 176,
-      "mtime": 1796700197
+      "mtime": 1796703857
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-24-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-25-17.md",
       "size": 176,
-      "mtime": 1796700257
+      "mtime": 1796703917
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-25-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-26-18.md",
       "size": 176,
-      "mtime": 1796700317
+      "mtime": 1796703978
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-26-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-27-18.md",
       "size": 176,
-      "mtime": 1796700377
+      "mtime": 1796704038
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-27-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-28-20.md",
       "size": 176,
-      "mtime": 1796700437
+      "mtime": 1796704100
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-28-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-29-17.md",
       "size": 176,
-      "mtime": 1796700497
+      "mtime": 1796704157
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-29-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-30-18.md",
       "size": 176,
-      "mtime": 1796700557
+      "mtime": 1796704218
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-30-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-31-17.md",
       "size": 176,
-      "mtime": 1796700617
+      "mtime": 1796704277
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-31-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-32-18.md",
       "size": 176,
-      "mtime": 1796700677
+      "mtime": 1796704338
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-32-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-33-17.md",
       "size": 176,
-      "mtime": 1796700737
+      "mtime": 1796704397
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-33-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-34-17.md",
       "size": 176,
-      "mtime": 1796700797
+      "mtime": 1796704457
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-34-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-35-17.md",
       "size": 176,
-      "mtime": 1796700857
+      "mtime": 1796704517
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_12-35-17.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-08_13-36-17.md",
       "size": 176,
-      "mtime": 1796700917
+      "mtime": 1796704577
     },
     {
       "path": "profiles/aroundit/cron/output/43c8a15ce3ba/2026-10-12_11-04-20.md",
@@ -19353,16 +19633,6 @@
       "mtime": 1795482196
     },
     {
-      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-07_20-46-44.md",
-      "size": 146961,
-      "mtime": 1796644004
-    },
-    {
-      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-07_21-04-54.md",
-      "size": 146961,
-      "mtime": 1796645094
-    },
-    {
       "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-07_21-22-36.md",
       "size": 146961,
       "mtime": 1796646156
@@ -19603,6 +19873,16 @@
       "mtime": 1796700772
     },
     {
+      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-08_12-53-16.md",
+      "size": 146962,
+      "mtime": 1796701996
+    },
+    {
+      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-08_13-14-06.md",
+      "size": 147895,
+      "mtime": 1796703246
+    },
+    {
       "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/monitor_last_output.txt",
       "size": 2220,
       "mtime": 1789021926
@@ -19611,11 +19891,6 @@
       "path": "profiles/aroundit/cron/output/b37cb53664d5/2026-10-26_09-00-37.md",
       "size": 14013,
       "mtime": 1792972837
-    },
-    {
-      "path": "profiles/aroundit/cron/output/d2348c1bdd04/2026-11-26_00-08-20.md",
-      "size": 42415,
-      "mtime": 1795619300
     },
     {
       "path": "profiles/aroundit/cron/output/d2348c1bdd04/2026-11-26_06-10-12.md",
@@ -19863,6 +20138,11 @@
       "mtime": 1796681157
     },
     {
+      "path": "profiles/aroundit/cron/output/d2348c1bdd04/2026-12-08_13-06-58.md",
+      "size": 42486,
+      "mtime": 1796702818
+    },
+    {
       "path": "profiles/aroundit/cron/output/f8d01f1fa642/2026-12-05_04-21-27.md",
       "size": 41309,
       "mtime": 1796412087
@@ -19874,18 +20154,18 @@
     },
     {
       "path": "profiles/aroundit/cron/ticker_heartbeat",
-      "size": 22,
-      "mtime": 1796700916
+      "size": 23,
+      "mtime": 1796704576
     },
     {
       "path": "profiles/aroundit/cron/ticker_last_success",
       "size": 17,
-      "mtime": 1796700916
+      "mtime": 1796704576
     },
     {
       "path": "profiles/aroundit/cron/usage_audit.jsonl",
-      "size": 2813515,
-      "mtime": 1796700770
+      "size": 2814435,
+      "mtime": 1796703245
     },
     {
       "path": "profiles/aroundit/desktop/interrupted_turns.json.lock",
@@ -20095,7 +20375,7 @@
     {
       "path": "profiles/aroundit/gmail-events/bridge-health.json",
       "size": 57,
-      "mtime": 1796700917
+      "mtime": 1796704577
     },
     {
       "path": "profiles/aroundit/gmail-events/bridge-recovery-handoff-20260928.md",
@@ -20795,7 +21075,7 @@
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/latest-check.json",
       "size": 2156,
-      "mtime": 1796681151
+      "mtime": 1796702807
     },
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/latest-recheck-shorts.json",
@@ -20809,13 +21089,13 @@
     },
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/latest-shorts.json",
-      "size": 424645,
-      "mtime": 1796681151
+      "size": 426917,
+      "mtime": 1796702807
     },
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/latest-videos.json",
-      "size": 500286,
-      "mtime": 1796681151
+      "size": 499285,
+      "mtime": 1796702807
     },
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/mCb-rzx7YEU-watch.json",
@@ -21235,7 +21515,7 @@
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/state.json",
       "size": 177385,
-      "mtime": 1796681154
+      "mtime": 1796702807
     },
     {
       "path": "profiles/aroundit/monitoring/manami-allaboutworld/uCKKlisAKZM-watch.json",
@@ -21510,7 +21790,7 @@
     {
       "path": "profiles/aroundit/omh/memory/prefetch_receipt.json",
       "size": 2750,
-      "mtime": 1796700498
+      "mtime": 1796704158
     },
     {
       "path": "profiles/aroundit/omh/memory/principal.key",
@@ -21589,23 +21869,23 @@
     },
     {
       "path": "profiles/aroundit/omh/runtime/approval-bypass.json",
-      "size": 2452,
-      "mtime": 1796700497
+      "size": 2450,
+      "mtime": 1796704158
     },
     {
       "path": "profiles/aroundit/omh/runtime/awareness_delivery.json",
       "size": 9787,
-      "mtime": 1796700497
+      "mtime": 1796704158
     },
     {
       "path": "profiles/aroundit/omh/runtime/engagement-nudges.json",
       "size": 13815,
-      "mtime": 1796700755
+      "mtime": 1796704623
     },
     {
       "path": "profiles/aroundit/omh/runtime/plugin-session-end.json",
       "size": 356,
-      "mtime": 1796700770
+      "mtime": 1796703658
     },
     {
       "path": "profiles/aroundit/omh/runtime/research_receipts/.20261006_145632_8d132362-6046f258a970817c.jsonl.lock",
@@ -21724,8 +22004,8 @@
     },
     {
       "path": "profiles/aroundit/omh/runtime/tool-bursts.json",
-      "size": 22304,
-      "mtime": 1796700767
+      "size": 22340,
+      "mtime": 1796704623
     },
     {
       "path": "profiles/aroundit/omh/runtime/update-baseline.json",
@@ -21809,13 +22089,13 @@
     },
     {
       "path": "profiles/aroundit/plugins/.install-metadata.json",
-      "size": 523,
-      "mtime": 1794104501
+      "size": 1024,
+      "mtime": 1796703000
     },
     {
       "path": "profiles/aroundit/plugins/.install-metadata.json.lock",
       "size": 0,
-      "mtime": 1794104501
+      "mtime": 1796703000
     },
     {
       "path": "profiles/aroundit/plugins/claude-subscription-directsdk-experimental/.gitignore",
@@ -22111,6 +22391,251 @@
       "path": "profiles/aroundit/plugins/claude-subscription-directsdk-experimental/tests/test_native_progress_liveness.py",
       "size": 5235,
       "mtime": 1794104500
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/.hermes-catalog.json",
+      "size": 238,
+      "mtime": 1796703000
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/README.md",
+      "size": 16501,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/__init__.py",
+      "size": 622,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/dashboard/device_api.py",
+      "size": 5713,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/dashboard/manifest.json",
+      "size": 247,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/dashboard/pair_api.py",
+      "size": 9612,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/dashboard/plugin_api.py",
+      "size": 1183,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/dashboard/push_api.py",
+      "size": 6500,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/device/__init__.py",
+      "size": 27246,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/device/bridge.py",
+      "size": 34017,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/device/continuation.py",
+      "size": 4946,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/legacy.py",
+      "size": 6356,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/openapi.yaml",
+      "size": 23661,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/plugin.yaml",
+      "size": 1559,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/push/__init__.py",
+      "size": 53,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/push/activity.py",
+      "size": 19068,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/push/adapter.py",
+      "size": 78487,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/push/pairing.py",
+      "size": 22214,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/push/privacy.py",
+      "size": 7960,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/pyproject.toml",
+      "size": 455,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/pytest.ini",
+      "size": 61,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/conftest.py",
+      "size": 1907,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/push_plugin.py",
+      "size": 5624,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_access_refresh.py",
+      "size": 9932,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_bridge.py",
+      "size": 25360,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_continuation.py",
+      "size": 9595,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_device_cron_gate.py",
+      "size": 7758,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_device_gating.py",
+      "size": 10104,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_hermes_profiles.py",
+      "size": 7251,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_hermes_turn_hooks.py",
+      "size": 26024,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_legacy_handover.py",
+      "size": 18382,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_legacy_plugins.py",
+      "size": 14336,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_live_activity.py",
+      "size": 23616,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_live_activity_installs.py",
+      "size": 3171,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_pair_api.py",
+      "size": 82545,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_profiles.py",
+      "size": 8051,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_delivery.py",
+      "size": 18279,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_desktop_presence.py",
+      "size": 63459,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_gateway_prompts.py",
+      "size": 28091,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_notification_payloads.py",
+      "size": 46622,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_notification_text.py",
+      "size": 5259,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_privacy.py",
+      "size": 5431,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_silent_sessions.py",
+      "size": 11353,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_silent_sessions_profiles.py",
+      "size": 5207,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_push_webhook_seam.py",
+      "size": 4917,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_relay_redirects.py",
+      "size": 7167,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_reminders.py",
+      "size": 9819,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_wake.py",
+      "size": 3496,
+      "mtime": 1796702993
+    },
+    {
+      "path": "profiles/aroundit/plugins/hermes-mobile-app-connector/tests/test_windows_locks.py",
+      "size": 2836,
+      "mtime": 1796702993
     },
     {
       "path": "profiles/aroundit/plugins/omh/.omh-plugin-manifest.json",
@@ -23770,7 +24295,7 @@
     {
       "path": "profiles/aroundit/runtime/active_sessions.json",
       "size": 15,
-      "mtime": 1796689137
+      "mtime": 1796703658
     },
     {
       "path": "profiles/aroundit/runtime/active_sessions.lock",
@@ -24195,7 +24720,7 @@
     {
       "path": "profiles/aroundit/skills/.usage.json",
       "size": 62786,
-      "mtime": 1796700497
+      "mtime": 1796704157
     },
     {
       "path": "profiles/aroundit/skills/.usage.json.lock",
@@ -24476,531 +25001,6 @@
       "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/layouts/winding-roadmap.md",
       "size": 799,
       "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/structured-content-template.md",
-      "size": 5515,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/aged-academia.md",
-      "size": 990,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/bold-graphic.md",
-      "size": 920,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/chalkboard.md",
-      "size": 2204,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/claymation.md",
-      "size": 654,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/corporate-memphis.md",
-      "size": 612,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/craft-handmade.md",
-      "size": 1429,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/cyberpunk-neon.md",
-      "size": 625,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/hand-drawn-edu.md",
-      "size": 2648,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/ikea-manual.md",
-      "size": 572,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/kawaii.md",
-      "size": 653,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/knolling.md",
-      "size": 584,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/lego-brick.md",
-      "size": 574,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/morandi-journal.md",
-      "size": 2233,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/origami.md",
-      "size": 607,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/pixel-art.md",
-      "size": 562,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/pop-laboratory.md",
-      "size": 2174,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/retro-pop-grid.md",
-      "size": 2106,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/storybook-watercolor.md",
-      "size": 703,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/subway-map.md",
-      "size": 591,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/technical-schematic.md",
-      "size": 983,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/baoyu-infographic/references/styles/ui-wireframe.md",
-      "size": 596,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/claude-design/SKILL.md",
-      "size": 25204,
-      "mtime": 1793644962
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/SKILL.md",
-      "size": 24075,
-      "mtime": 1786805900
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/references/official-cli.md",
-      "size": 7531,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/references/rest-api.md",
-      "size": 10363,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/references/template-integrity.md",
-      "size": 8821,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/references/workflow-format.md",
-      "size": 8025,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/_common.py",
-      "size": 33792,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/auto_fix_deps.py",
-      "size": 8351,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/check_deps.py",
-      "size": 17184,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/comfyui_setup.sh",
-      "size": 10447,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/extract_schema.py",
-      "size": 11327,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/fetch_logs.py",
-      "size": 5690,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/hardware_check.py",
-      "size": 17905,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/health_check.py",
-      "size": 8208,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/run_batch.py",
-      "size": 9100,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/run_workflow.py",
-      "size": 31649,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/scripts/ws_monitor.py",
-      "size": 10512,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/README.md",
-      "size": 2244,
-      "mtime": 1786266700
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/conftest.py",
-      "size": 1528,
-      "mtime": 1785250902
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/pytest.ini",
-      "size": 132,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/test_check_deps.py",
-      "size": 2362,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/test_cloud_integration.py",
-      "size": 4324,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/test_common.py",
-      "size": 16353,
-      "mtime": 1785250902
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/test_extract_schema.py",
-      "size": 7972,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/tests/test_run_workflow.py",
-      "size": 8762,
-      "mtime": 1785250902
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/README.md",
-      "size": 3932,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/animatediff_video.json",
-      "size": 2071,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/flux_dev_txt2img.json",
-      "size": 2232,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/sd15_txt2img.json",
-      "size": 1474,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/sdxl_img2img.json",
-      "size": 1652,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/sdxl_inpaint.json",
-      "size": 1873,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/sdxl_txt2img.json",
-      "size": 1449,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/upscale_4x.json",
-      "size": 864,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/comfyui/workflows/wan_video_t2v.json",
-      "size": 2189,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/design-md/SKILL.md",
-      "size": 8477,
-      "mtime": 1785250902
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/design-md/templates/starter.md",
-      "size": 2566,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/excalidraw/SKILL.md",
-      "size": 7297,
-      "mtime": 1785250902
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/excalidraw/references/colors.md",
-      "size": 1777,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/excalidraw/references/dark-mode.md",
-      "size": 2282,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/excalidraw/references/examples.md",
-      "size": 14226,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/excalidraw/scripts/upload.py",
-      "size": 3817,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/humanizer/LICENSE",
-      "size": 1066,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/humanizer/SKILL.md",
-      "size": 34463,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/README.md",
-      "size": 886,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/SKILL.md",
-      "size": 12157,
-      "mtime": 1795425459
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/animation-design-thinking.md",
-      "size": 7205,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/animations.md",
-      "size": 8836,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/camera-and-3d.md",
-      "size": 4132,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/decorations.md",
-      "size": 5006,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/equations.md",
-      "size": 6086,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/graphs-and-data.md",
-      "size": 4628,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/mobjects.md",
-      "size": 9739,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/paper-explainer.md",
-      "size": 9333,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/production-quality.md",
-      "size": 5904,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/rendering.md",
-      "size": 5388,
-      "mtime": 1795425459
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/scene-planning.md",
-      "size": 2751,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/troubleshooting.md",
-      "size": 4319,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/updaters-and-trackers.md",
-      "size": 8500,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/references/visual-design.md",
-      "size": 4762,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/manim-video/scripts/setup.sh",
-      "size": 921,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/README.md",
-      "size": 3316,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/SKILL.md",
-      "size": 27534,
-      "mtime": 1786805900
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/animation.md",
-      "size": 10456,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/color-systems.md",
-      "size": 8647,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/core-api.md",
-      "size": 9841,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/export-pipeline.md",
-      "size": 16295,
-      "mtime": 1795046990
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/interaction.md",
-      "size": 8345,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/shapes-and-geometry.md",
-      "size": 7213,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/troubleshooting.md",
-      "size": 13041,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/typography.md",
-      "size": 6779,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/visual-effects.md",
-      "size": 23456,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/references/webgl-and-3d.md",
-      "size": 8893,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/scripts/export-frames.js",
-      "size": 9365,
-      "mtime": 1796333969
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/scripts/render.sh",
-      "size": 2919,
-      "mtime": 1790489089
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/scripts/serve.sh",
-      "size": 841,
-      "mtime": 1790489089
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/scripts/setup.sh",
-      "size": 2483,
-      "mtime": 1790489089
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/p5js/templates/viewer.html",
-      "size": 10858,
-      "mtime": 1784137460
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/popular-web-designs/SKILL.md",
-      "size": 9869,
-      "mtime": 1793644962
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/popular-web-designs/templates/airbnb.md",
-      "size": 14847,
-      "mtime": 1793644962
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/popular-web-designs/templates/airtable.md",
-      "size": 4323,
-      "mtime": 1793644962
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/popular-web-designs/templates/apple.md",
-      "size": 21145,
-      "mtime": 1793644962
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/popular-web-designs/templates/bmw.md",
-      "size": 10608,
-      "mtime": 1793644962
-    },
-    {
-      "path": "profiles/aroundit/skills/creative/popular-web-designs/templates/cal.md",
-      "size": 18605,
-      "mtime": 1793644962
     }
   ],
   "truncated_after": 5000

@@ -4,12 +4,16 @@ skills:
 
 plugins:
   enabled:
+    - hermes-mobile-app-connector
     - omh
   entries:
     omh:
       settings:
         omh_home: '/Users/insideden/.omh'
 
+  disabled: []
 memory:
   provider: omh
 _config_version: 56
+_default_plugins_installed:
+  - hermes-mobile-app-connector

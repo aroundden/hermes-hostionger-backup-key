@@ -20,7 +20,6 @@ exit_code=0
 │ claude-code      │ autonomous-ai-a… │ builtin  │ builtin  │ disabled         │
 │ codex            │ autonomous-ai-a… │ builtin  │ builtin  │ enabled          │
 │ computer-use     │ autonomous-ai-a… │ builtin  │ builtin  │ enabled          │
-│ event-driven-in… │ autonomous-ai-a… │ local    │ local    │ enabled          │
 │ hermes-agent     │ autonomous-ai-a… │ builtin  │ builtin  │ enabled          │
 │ hermes-messagin… │ autonomous-ai-a… │ local    │ local    │ enabled          │
 │ hermes-schedule… │ autonomous-ai-a… │ local    │ local    │ enabled          │
@@ -284,6 +283,6 @@ exit_code=0
 │ ulw-work         │ ultrawork        │ external │ local    │ enabled          │
 │ blocked-page-re… │ web              │ builtin  │ builtin  │ enabled          │
 └──────────────────┴──────────────────┴──────────┴──────────┴──────────────────┘
-24 hub-installed, 49 builtin, 199 local — 229 enabled, 43 disabled
+24 hub-installed, 49 builtin, 198 local — 228 enabled, 43 disabled
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
