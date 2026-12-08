@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-09T00:52:36.124012+09:00
+    Next run:  2026-12-09T02:04:43.277455+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-09T00:37:36.124012+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-09T00:32:47.920118+09:00)
-    Execution: completed  d2a1fe1ed38c4ce5b3413284afbafd98
+    Last run:  2026-12-09T01:33:46.965530+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T01:48:46.965530+09:00)
+    Execution: running  dddc06f3e4b84516b87a81bb6f285cad
     ⚠ Last failure at 2026-12-08T21:28:02.581731+09:00: GatewayUnavailableError: Gateway inaccessible: service_manager_unavailable — recovered since
 
   a4642e1093eb [active]
@@ -41,19 +41,18 @@ exit_code=0
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
     Last run:  2026-12-08T09:03:54.825690+09:00  ok
     Dispatch:  on time (scheduled 2026-12-08T09:00:00+09:00)
-    Execution: completed  373a7e1be2db41f58235a766ccf92422
     ⚠ Last failure at 2026-11-09T09:02:33.879962+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20505s. Credentials are still valid. — recovered since
 
   d2348c1bdd04 [active]
     Name:      세상모든이야기 마나미 출연·댓글 초안 모니터링
     Schedule:  every 360m
     Repeat:    ∞
-    Next run:  2026-12-09T01:08:06.402879+09:00
+    Next run:  2026-12-09T07:09:22.608019+09:00
     Deliver:   origin
     Skills:    aside-browser-operations, den-output-contract, manami-youtube-monitoring
-    Last run:  2026-12-08T19:08:06.402879+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-08T19:06:58.105065+09:00)
-    Execution: completed  d5d5187d46c14e6184b4c5d2575fe5f1
+    Last run:  2026-12-09T01:09:22.608019+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T01:08:06.402879+09:00)
+    Execution: completed  bc30156d5b6046c8b705c9e844028279
     ⚠ Last failure at 2026-11-08T10:38:07.857010+09:00: RuntimeError: Codex token refresh failed: Could not validate your refresh token. Please try signing in again. Run `herm… — recovered since
 
   7b42d002665a [paused]
@@ -68,14 +67,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-09T00:50:00+09:00
+    Next run:  2026-12-09T01:51:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-09T00:49:44.696719+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-09T00:49:00+09:00)
-    Execution: completed  e1261d20938240a4baadbc9761504549
+    Last run:  2026-12-09T01:50:44.746222+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T01:50:00+09:00)
+    Execution: completed  56064632881a42ab9ea394433029db2c
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
