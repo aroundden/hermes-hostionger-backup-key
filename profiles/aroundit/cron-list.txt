@@ -10,14 +10,14 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-08T20:50:40.895110+09:00
+    Next run:  2026-12-08T21:58:43.339055+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-08T20:35:40.895110+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-08T20:32:14.613908+09:00)
-    Execution: completed  0b521a302b784497983e16c813c68532
-    ⚠ Last failure at 2026-12-06T09:34:00.204496+09:00: RuntimeError: HTTP 401: Claude Code is installed but has no usable login in the environment Hermes runs it in. Run `cla… — recovered since
+    Last run:  2026-12-08T21:28:02.581731+09:00  error: GatewayUnavailableError: Gateway inaccessible: service_manager_unavailable
+    Dispatch:  on time (scheduled 2026-12-08T21:43:02.581731+09:00)
+    Execution: running  c4d8c56f5f904941bc5e1e02184c8ac4
+    ⚠ Last failure at 2026-12-08T21:28:02.581731+09:00: GatewayUnavailableError: Gateway inaccessible: service_manager_unavailable
 
   a4642e1093eb [active]
     Name:      AROUNDit 월 25일 다건이체 사전점검
@@ -68,14 +68,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-08T20:45:00+09:00
+    Next run:  2026-12-08T21:46:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-08T20:44:28.430460+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-08T20:44:00+09:00)
-    Execution: completed  c7db624f0e694b76a2af7d04651b6abe
+    Last run:  2026-12-08T21:45:44.447835+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-08T21:45:00+09:00)
+    Execution: completed  8d4ddc37c59c4346992e59a8ac44a8ad
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
