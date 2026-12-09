@@ -10,28 +10,28 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2026-12-09T21:08:43.290114+09:00
+    Next run:  2026-12-09T22:09:43.441896+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-09T19:08:28.970376+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-09T20:08:28.970376+09:00)
-    Execution: running  a1beb25eff1a47b79bc5929207cf6c5e
+    Last run:  2026-12-09T20:09:28.517807+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T21:09:28.517807+09:00)
+    Execution: running  a65a5d121d28415083efda077331a007
     ⚠ Last failure at 2026-10-23T03:50:58.067354+09:00: Script exited with code 4 — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2026-12-09T20:09:44.225118+09:00
+    Next run:  2026-12-09T21:11:44.245156+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2026-12-09T19:39:44.225118+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-09T19:38:44.233189+09:00)
-    Execution: completed  7d55996db048485ca442b09a07267208
+    Last run:  2026-12-09T20:41:44.245156+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T20:40:44.071743+09:00)
+    Execution: completed  e5c3818ff58543d6922f2fa01442b2cb
     ⚠ Last failure at 2026-12-08T07:00:23.803246+09:00: Script exited with code 1 — recovered since
 
   72963b1a5e65 [active]
@@ -51,13 +51,13 @@ exit_code=0
     Name:      새 녹음 요약
     Schedule:  0 9,15,21 * * *
     Repeat:    ∞
-    Next run:  2026-12-09T21:00:00+09:00
+    Next run:  2026-12-10T09:00:00+09:00
     Deliver:   origin
     Skills:    recording-intelligence-operations, second-brain-operations, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/den/scripts
-    Last run:  2026-12-09T15:01:44.750852+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-09T15:00:00+09:00)
-    Execution: completed  f317707a1a4b4118b68bae2a2b059ddf
+    Last run:  2026-12-09T21:01:58.670350+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T21:00:00+09:00)
+    Execution: completed  ba636c9bdd8c466ea15bb1d1e69a56ac
     ⚠ Last failure at 2026-11-08T15:00:49.758982+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 85409s. Credentials are still valid. — recovered since
 
   4624d933404b [active]
@@ -96,12 +96,12 @@ exit_code=0
     Name:      에이닷 노트 새 항목 → 5_den + MarkMe 기본함
     Schedule:  every 10m
     Repeat:    ∞
-    Next run:  2026-12-09T20:08:43.620712+09:00
+    Next run:  2026-12-09T21:14:43.551298+09:00
     Deliver:   slack:C0BM6HMVDQB
     Script:    adot_note_watch.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-09T19:58:43.620712+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-09T19:57:43.654293+09:00)
-    Execution: completed  c766366a3d0b4a99b136f973d7b8e85a
+    Last run:  2026-12-09T21:04:43.551298+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-09T21:03:43.675215+09:00)
+    Execution: completed  e26834a2013d48fc87f0a01dfcf8c888
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
