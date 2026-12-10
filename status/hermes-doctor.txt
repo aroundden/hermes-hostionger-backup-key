@@ -1,6 +1,5 @@
 $ /Users/insideden/.hermes/hermes-agent/venv/bin/hermes doctor
-exit_code=124
-timed_out_after=20s
+exit_code=1
 
 
 ┌─────────────────────────────────────────────────────────┐
@@ -80,10 +79,10 @@ timed_out_after=20s
   ✓ ~/.hermes/profiles/den/memories/ directory exists
   ✓ MEMORY.md exists (529 chars)
   ✓ USER.md exists (345 chars)
-  ✓ ~/.hermes/profiles/den/state.db exists (3992 sessions)
+  ✓ ~/.hermes/profiles/den/state.db exists (3994 sessions)
     → state.db write-health probe skipped: store is held by a live writer and larger than 1 GB (run 'hermes doctor --fix' to probe it)
-    → state.db logical size 1.1 GB, 285,426 pages, 0 free, WAL 0 B
-    → 72,889 messages, 3,992 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 2119) serving profiles default, aroundit, den, omh-tui, pm, smd)
+    → state.db logical size 1.1 GB, 285,457 pages, 0 free, WAL 0 B
+    → 72,889 messages, 3,994 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 2119) serving profiles default, aroundit, den, omh-tui, pm, smd)
     → FTS tables: messages_fts, messages_fts_trigram
   ⚠ state.db is large (1.1 GB) (consider enabling sessions.auto_prune in config.yaml to bound growth; run 'hermes sessions optimize-storage' offline (with the host gateway stopped) to compact FTS storage)
   ✓ ~/.hermes/profiles/den/cron/ store is writable
@@ -154,4 +153,29 @@ timed_out_after=20s
 
 ◆ Memory Provider
   ✓ omh provider active
+
+◆ NeMo Relay Plugins
+  ⚠ Relay plugin configuration could not be read (Hermes runs without Relay plugins)
+    → validate() got an unexpected keyword argument 'additional_plugins_toml'
+
+◆ Profiles
+  ✓ 5 profile(s) found
+  ✓   aroundit: gateway running, gpt-6-astra
+  ✓   den: gateway running, gpt-6-astra
+  ✓   omh-tui: gateway running, no alias
+  ✓   pm: gateway running, gpt-6-sol
+  ✓   smd: gateway running, gpt-6-sol
+
+────────────────────────────────────────────────────────────
+  Found 6 issue(s) to address:
+
+  1. state.db is large — enable sessions.auto_prune in config.yaml and run 'hermes sessions optimize-storage' offline (gateway stopped)
+  2. Run 'hermes setup' to configure missing API keys for full tool access
+  3. Root npm package has 5 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  4. web workspace has 7 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  5. ui-tui workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  6. Fix the Relay plugin configuration shown under NeMo Relay Plugins.
+
+  Tip: run 'hermes doctor --fix' to auto-fix what's possible.
+
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
