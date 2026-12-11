@@ -10,40 +10,40 @@ exit_code=0
     Name:      SMD Daily Brief — 에스피식 아침 브리프
     Schedule:  30 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-11T09:30:00+09:00
+    Next run:  2026-12-14T09:30:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-10T09:32:15.008460+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-10T09:30:00+09:00)
-    Execution: completed  86f7ff13570f4071b2d61ca69e456c2c
+    Last run:  2026-12-11T09:32:14.258236+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-11T09:30:00+09:00)
+    Execution: completed  33a07a1a8088467594e028a9d11c08fc
     ⚠ Last failure at 2026-11-09T09:30:48.092348+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 18811s. Credentials are still valid. — recovered since
 
   76303332d061 [active]
     Name:      SPC 매거진/SNS 업데이트 알림
     Schedule:  31 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-11T09:31:00+09:00
+    Next run:  2026-12-14T09:31:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, den-output-contract
     Script:    spc_social_watch_notify.py
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-10T09:39:37.473835+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-10T09:31:00+09:00)
-    Execution: completed  32824d1c90e441e4899d6f17e2874a74
+    Last run:  2026-12-11T09:38:42.850257+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-11T09:31:00+09:00)
+    Execution: completed  aad39c31a4f54a74a41cc5789df30089
     ⚠ Last failure at 2026-11-17T09:39:20.661306+09:00: 신규 SPC 매거진·SNS 12건을 검토하고 5개 항목으로 요약했으나, 로컬 형식 검사에서 `length` 오류가 발생해 발송용 최종본을 확정하지 못했습니다. ACK는 실행하지 않았으며 다음 감지에서 재시도합니다. — recovered since
 
   d6df4f1599af [active]
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-11T09:00:00+09:00
+    Next run:  2026-12-11T10:00:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-10T17:45:28.239081+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-10T17:45:00+09:00)
-    Execution: completed  20a7e893f6d74457908c80dcf01357dd
+    Last run:  2026-12-11T09:46:01.752220+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-11T09:45:00+09:00)
+    Execution: completed  ac6b4e9d540e49ecbd24eed98832cd0a
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
