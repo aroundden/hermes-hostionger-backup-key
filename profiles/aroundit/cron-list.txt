@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-13T06:47:05.969874+09:00
+    Next run:  2026-12-13T07:39:38.024911+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-13T06:32:05.969874+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-13T06:30:19.965737+09:00)
-    Execution: completed  a714a3f80d884b36951b973518ca757b
+    Last run:  2026-12-13T07:24:38.024911+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-13T07:21:51.944791+09:00)
+    Execution: completed  e1fb58dde90642d39b0ca0fe3d34ac83
     ⚠ Last failure at 2026-12-11T08:03:23.893928+09:00: interrupted — recovered since
 
   a4642e1093eb [active]
@@ -47,12 +47,12 @@ exit_code=0
     Name:      세상모든이야기 마나미 출연·댓글 초안 모니터링
     Schedule:  every 360m
     Repeat:    ∞
-    Next run:  2026-12-13T07:27:13.812658+09:00
+    Next run:  2026-12-13T13:27:59.825439+09:00
     Deliver:   origin
     Skills:    aside-browser-operations, den-output-contract, manami-youtube-monitoring
-    Last run:  2026-12-13T01:27:13.812658+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-13T01:26:10.058986+09:00)
-    Execution: completed  8a771a46ea3647f8946019703d42e500
+    Last run:  2026-12-13T07:27:59.825439+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-13T07:27:13.812658+09:00)
+    Execution: completed  82df6c44b0b04ac69bca9b18c703ca37
     ⚠ Last failure at 2026-11-08T10:38:07.857010+09:00: RuntimeError: Codex token refresh failed: Could not validate your refresh token. Please try signing in again. Run `herm… — recovered since
 
   7b42d002665a [paused]
@@ -67,14 +67,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-13T06:37:00+09:00
+    Next run:  2026-12-13T07:38:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-13T06:36:23.537951+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-13T06:36:00+09:00)
-    Execution: completed  73cba40a405f43a58f4e683d50027e62
+    Last run:  2026-12-13T07:37:23.524939+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-13T07:37:00+09:00)
+    Execution: completed  eb28ae6a6b1c48b7b0e1ab8a97d88dbc
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
