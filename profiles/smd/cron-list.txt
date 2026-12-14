@@ -10,40 +10,40 @@ exit_code=0
     Name:      SMD Daily Brief — 에스피식 아침 브리프
     Schedule:  30 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-14T09:30:00+09:00
+    Next run:  2026-12-15T09:30:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-11T09:32:14.258236+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-11T09:30:00+09:00)
-    Execution: completed  33a07a1a8088467594e028a9d11c08fc
+    Last run:  2026-12-14T09:32:09.002913+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-14T09:30:00+09:00)
+    Execution: completed  6e569ac0435e46acbf5d9b3592d3a750
     ⚠ Last failure at 2026-11-09T09:30:48.092348+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 18811s. Credentials are still valid. — recovered since
 
   76303332d061 [active]
     Name:      SPC 매거진/SNS 업데이트 알림
     Schedule:  31 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-14T09:31:00+09:00
+    Next run:  2026-12-15T09:31:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, den-output-contract
     Script:    spc_social_watch_notify.py
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-11T09:38:42.850257+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-11T09:31:00+09:00)
-    Execution: completed  aad39c31a4f54a74a41cc5789df30089
-    ⚠ Last failure at 2026-11-17T09:39:20.661306+09:00: 신규 SPC 매거진·SNS 12건을 검토하고 5개 항목으로 요약했으나, 로컬 형식 검사에서 `length` 오류가 발생해 발송용 최종본을 확정하지 못했습니다. ACK는 실행하지 않았으며 다음 감지에서 재시도합니다. — recovered since
+    Last run:  2026-12-14T09:39:44.524215+09:00  error: SNS 업데이트 본문은 신규 게시물 11건과 `latelier_korea` 확인 불가를 검토했으나, 로컬 형식 검사에서 `length`·`missing_source_link` 오류가 지속되어 ACK 및 알림 완료 처리를 진행하지 못했습니다.
+    Dispatch:  on time (scheduled 2026-12-14T09:31:00+09:00)
+    Execution: failed  6e79c0329910447a9c861ab7a00d4c29
+    ⚠ Last failure at 2026-12-14T09:39:44.524215+09:00: SNS 업데이트 본문은 신규 게시물 11건과 `latelier_korea` 확인 불가를 검토했으나, 로컬 형식 검사에서 `length`·`missing_source_link` 오류가 지속되어 ACK 및 알림 완료 …
 
   d6df4f1599af [active]
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-14T09:15:00+09:00
+    Next run:  2026-12-14T10:15:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-14T09:01:06.498375+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-14T09:00:00+09:00)
-    Execution: completed  40d5d2d0ab194dd18b425c6fda1709f0
+    Last run:  2026-12-14T10:01:22.482596+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-14T10:00:00+09:00)
+    Execution: completed  4a876831dbca432b8f4d099cbe385bd3
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
