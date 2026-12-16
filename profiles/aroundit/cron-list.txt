@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-16T09:16:58.752783+09:00
+    Next run:  2026-12-16T10:15:56.215718+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-16T09:01:58.752783+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-16T08:58:08.595396+09:00)
-    Execution: completed  c6207e24e7e84a9e9a25d5389c54ae4e
+    Last run:  2026-12-16T10:00:56.215718+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-16T09:53:50.855246+09:00)
+    Execution: completed  fc04011433a643769f682ce2e5a2361a
     ⚠ Last failure at 2026-12-11T08:03:23.893928+09:00: interrupted — recovered since
 
   a4642e1093eb [active]
@@ -39,9 +39,9 @@ exit_code=0
     Skills:    gmail-workflow-automation, google-workspace, den-output-contract
     Script:    gmail_deadline_reminder_agent_input.sh
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-15T09:03:43.268442+09:00  ok
+    Last run:  2026-12-16T09:03:08.629943+09:00  ok
     Dispatch:  on time (scheduled 2026-12-16T09:00:00+09:00)
-    Execution: running  689b37ccf63a43ebb846686cc468ff72
+    Execution: completed  689b37ccf63a43ebb846686cc468ff72
     ⚠ Last failure at 2026-11-09T09:02:33.879962+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20505s. Credentials are still valid. — recovered since
 
   d2348c1bdd04 [active]
@@ -68,14 +68,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-16T09:03:00+09:00
+    Next run:  2026-12-16T10:04:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-16T09:02:34.400415+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-16T09:02:00+09:00)
-    Execution: completed  d68dfa1bde2540788a2b1419570f3ce0
+    Last run:  2026-12-16T10:03:36.613974+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-16T10:03:00+09:00)
+    Execution: completed  0ea8d35cb75942549e95e2487e2bd4a8
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
