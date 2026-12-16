@@ -336,6 +336,7 @@ exit_code=0
 │                 │             │         │ backend         │                  │
 │                 │             │         │ (flux-2-klein,  │                  │
 │                 │             │         │ flux-2-pro,     │                  │
+│                 │             │         │ nano-banana-3,  │                  │
 │                 │             │         │ nano-banana-2,  │                  │
 │                 │             │         │ nano-banana-pr… │                  │
 │                 │             │         │ gpt-image-1.5,  │                  │
@@ -1299,7 +1300,7 @@ exit_code=0
 │                 │             │         │ auth`) or       │                  │
 │                 │             │         │ XAI_API_KEY     │                  │
 │                 │             │         │ (https://x.ai). │                  │
-│ claude-subscri… │ enabled     │ 0.3.4   │ Claude          │ catalog:officia… │
+│ claude-subscri… │ enabled     │ 0.5.5   │ Claude          │ catalog:officia… │
 │                 │             │         │ Subscription    │                  │
 │                 │             │         │ DirectSDK       │                  │
 │                 │             │         │ (Experimental)  │                  │
@@ -1313,6 +1314,10 @@ exit_code=0
 │                 │             │         │ tools,          │                  │
 │                 │             │         │ approvals and   │                  │
 │                 │             │         │ compaction      │                  │
+│ google          │ enabled     │ 1.1.0   │ Google Gemini   │ catalog:officia… │
+│                 │             │         │ (Google AI      │                  │
+│                 │             │         │ Ultra plan and  │                  │
+│                 │             │         │ Gemini API key) │                  │
 │ herdr-agent-st… │ enabled     │ 1.0     │ Report Hermes   │ user             │
 │                 │             │         │ Agent lifecycle │                  │
 │                 │             │         │ state to Herdr  │                  │
@@ -1367,6 +1372,54 @@ exit_code=0
 │                 │             │         │ Jev.            │                  │
 │                 │             │         │ provenance:     │                  │
 │                 │             │         │ manual          │                  │
+│ qqbot           │ enabled     │ 2.0.1   │ QQ Bot gateway  │ catalog:officia… │
+│                 │             │         │ adapter for     │                  │
+│                 │             │         │ Hermes Agent on │                  │
+│                 │             │         │ the official QQ │                  │
+│                 │             │         │ Bot API v2.     │                  │
+│                 │             │         │ WebSocket       │                  │
+│                 │             │         │ gateway for     │                  │
+│                 │             │         │ inbound DMs,    │                  │
+│                 │             │         │ group and guild │                  │
+│                 │             │         │ chats, REST for │                  │
+│                 │             │         │ outbound text   │                  │
+│                 │             │         │ and native      │                  │
+│                 │             │         │ media, voice    │                  │
+│                 │             │         │ transcription,  │                  │
+│                 │             │         │ scan-to-config… │                  │
+│                 │             │         │ setup and       │                  │
+│                 │             │         │ home-channel    │                  │
+│                 │             │         │ cron delivery.  │                  │
+│                 │             │         │ Formerly built  │                  │
+│                 │             │         │ into Hermes     │                  │
+│                 │             │         │ core.           │                  │
+│                 │             │         │                 │                  │
+│ weixin          │ enabled     │ 2.0.2   │ Weixin          │ catalog:officia… │
+│                 │             │         │ (personal       │                  │
+│                 │             │         │ WeChat) gateway │                  │
+│                 │             │         │ adapter for     │                  │
+│                 │             │         │ Hermes Agent    │                  │
+│                 │             │         │ over Tencent's  │                  │
+│                 │             │         │ iLink Bot API.  │                  │
+│                 │             │         │ Long-polls      │                  │
+│                 │             │         │ getupdates for  │                  │
+│                 │             │         │ inbound         │                  │
+│                 │             │         │ messages,       │                  │
+│                 │             │         │ echoes each     │                  │
+│                 │             │         │ peer's          │                  │
+│                 │             │         │ context_token   │                  │
+│                 │             │         │ on replies, and │                  │
+│                 │             │         │ moves media     │                  │
+│                 │             │         │ through the     │                  │
+│                 │             │         │ AES-128-ECB     │                  │
+│                 │             │         │ encrypted CDN.  │                  │
+│                 │             │         │ `hermes gateway │                  │
+│                 │             │         │ setup` performs │                  │
+│                 │             │         │ the iLink QR    │                  │
+│                 │             │         │ login. Formerly │                  │
+│                 │             │         │ built into      │                  │
+│                 │             │         │ Hermes core.    │                  │
+│                 │             │         │                 │                  │
 └─────────────────┴─────────────┴─────────┴─────────────────┴──────────────────┘
 
 Compact view: hermes plugins list --plain --no-bundled

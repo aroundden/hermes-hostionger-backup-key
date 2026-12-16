@@ -10,15 +10,15 @@ exit_code=0
     Name:      Spidey 자동 업무 관리
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-16T14:08:33.866526+09:00
+    Next run:  2026-12-16T15:10:30.901892+09:00
     Deliver:   slack:D0CF7MG3JRK:1793925663.905169
     Script:    spidey_scan.py
     Timezone:  Asia/Seoul
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
-    Last run:  2026-12-16T14:07:33.866526+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-16T14:07:33.103592+09:00)
-    Execution: completed  5581e86fccc0461783e344cf1955243a
-    ⚠ Last failure at 2026-12-08T21:28:02.697233+09:00: GatewayUnavailableError: Gateway inaccessible: service_manager_unavailable — recovered since
+    Last run:  2026-12-16T15:09:30.901892+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-16T15:08:31.083728+09:00)
+    Execution: completed  0b0a3d21c2a14663b7f8a8133833b06e
+    ⚠ Last failure at 2026-12-16T14:09:58.338907+09:00: AttributeError: module 'hermes_cli.gateway_service_owner' has no attribute '_operation' — recovered since
 
   255d5cdcc227 [active]
     Name:      Spidey 주말 자동화·반복 교정 제안
@@ -33,6 +33,3 @@ exit_code=0
     Dispatch:  on time (scheduled 2026-12-13T09:00:00+09:00)
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
-⚠ A previous `hermes update` pulled new code but did not restart running gateways.
-  Gateways may still be serving pre-update modules (mixed sys.modules).
-  Run `hermes update` or `hermes gateway restart`.

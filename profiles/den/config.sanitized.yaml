@@ -204,7 +204,7 @@ onboarding:
     tool_progress_prompt: true
 computer_use:
   grant_existing_profile: true
-_config_version: 56
+_config_version: 59
 image_gen:
   use_gateway: true
 platforms:
@@ -426,9 +426,12 @@ timezone: Asia/Seoul
 plugins:
   enabled:
     - claude-subscription-directsdk-experimental
+    - google
     - herdr-agent-state
     - hermes-mobile-app-connector
     - omh
+    - qqbot
+    - weixin
   entries:
     omh:
       settings:
@@ -445,4 +448,9 @@ sessions:
 auth:
   adopt_external_logins: false
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained

@@ -155,7 +155,7 @@ onboarding:
     busy_input_prompt: true
 computer_use:
   grant_existing_profile: false
-_config_version: 56
+_config_version: 59
 platforms:
   slack:
     enabled: true
@@ -340,8 +340,11 @@ timezone: Asia/Seoul
 plugins:
   enabled:
     - claude-subscription-directsdk-experimental
+    - google
     - hermes-mobile-app-connector
     - omh
+    - qqbot
+    - weixin
   entries:
     omh:
       settings:
@@ -352,4 +355,9 @@ sessions:
 auth:
   adopt_external_logins: false
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained

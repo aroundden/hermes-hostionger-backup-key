@@ -4,8 +4,11 @@ skills:
 
 plugins:
   enabled:
+    - google
     - hermes-mobile-app-connector
     - omh
+    - qqbot
+    - weixin
   entries:
     omh:
       settings:
@@ -14,6 +17,11 @@ plugins:
   disabled: []
 memory:
   provider: omh
-_config_version: 56
+_config_version: 59
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained

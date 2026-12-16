@@ -121,7 +121,6 @@ memory:
   nudge_interval: 10
   flush_min_turns: 6
 delegation:
-  max_iterations: 250
   model: gpt-6-astra
   provider: openai-codex
 skills:
@@ -151,7 +150,7 @@ updates:
   backup_keep: 5
   non_interactive_local_changes: stash
   parked_branch_strategy: update_in_place
-_config_version: 56
+_config_version: 59
 session_reset:
   mode: both
   idle_minutes: 1440
@@ -341,9 +340,12 @@ desktop:
 plugins:
   enabled:
     - claude-subscription-directsdk-experimental
+    - google
     - hermes-mobile-app-connector
     - homeassistant
     - omh
+    - qqbot
+    - weixin
   entries:
     omh:
       settings:
@@ -432,4 +434,9 @@ platforms:
     typing_indicator: true
     typing_status_text: 작업 중…
 _default_plugins_installed:
+  - google
   - hermes-mobile-app-connector
+  - qqbot
+  - weixin
+voice:
+  voice_chat_mode: chained
