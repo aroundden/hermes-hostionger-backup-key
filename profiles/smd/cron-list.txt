@@ -37,13 +37,22 @@ exit_code=0
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-16T13:15:00+09:00
+    Next run:  2026-12-16T14:15:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-16T13:00:38.319122+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-16T13:00:00+09:00)
-    Execution: completed  0c3648426ab94b8f91d54be83d05abe9
+    Last run:  2026-12-16T14:00:36.253822+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-16T14:00:00+09:00)
+    Execution: completed  e7506acc3aba46eea513de116f504667
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
+⚠ Not repairing the checkout now: ✗ Another Hermes update is already running (started 24s ago, process 84998).
+
+  Running two at once would corrupt the install. Wait for it to finish
+  (watch `hermes logs`), or close the Desktop/dashboard window that
+  started it, then run `hermes update` again.. Launch again once it finishes.
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
+⚠ A previous `hermes update` pulled new code but did not restart running gateways.
+  Gateways may still be serving pre-update modules (mixed sys.modules).
+  Run `hermes update` or `hermes gateway restart`.
+⚠ install out of sync (venv: out of sync with uv.lock) — run `hermes pm install`
