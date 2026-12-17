@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-17T14:39:40.679745+09:00
+    Next run:  2026-12-17T15:38:41.859514+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-17T14:24:40.679745+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-17T14:20:08.279824+09:00)
-    Execution: completed  2418c314c79e4e1f9607db3a87d7cdc9
+    Last run:  2026-12-17T15:23:41.859514+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-17T15:18:30.568996+09:00)
+    Execution: completed  4e2f9c4e8da841b383fb0dbb8b0bbd0e
     ⚠ Last failure at 2026-12-11T08:03:23.893928+09:00: interrupted — recovered since
 
   a4642e1093eb [active]
@@ -68,14 +68,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-17T14:36:00+09:00
+    Next run:  2026-12-17T15:37:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-17T14:35:31.809601+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-17T14:35:00+09:00)
-    Execution: completed  d61741ccb84f441bbb8ade6ccf2f7b12
+    Last run:  2026-12-17T15:36:32.067529+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-17T15:36:00+09:00)
+    Execution: completed  305994aa83d84ef2ba68b4c913150801
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
