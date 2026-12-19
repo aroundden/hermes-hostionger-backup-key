@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-19T17:40:34.453244+09:00
+    Next run:  2026-12-19T18:36:00.276637+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-19T17:25:34.453244+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-19T17:22:22.374331+09:00)
-    Execution: completed  8009fbefe76945dab59e619dc7eb1237
+    Last run:  2026-12-19T18:21:00.276637+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-19T18:17:46.200877+09:00)
+    Execution: completed  99d47c37512e4f628c6823fc179a58d3
     ⚠ The result was not delivered: Gmail report format invalid; delivery held without a fallback post. Check the target with `hermes cron status` or change it with `hermes cron edit a74bb2d8bc4c --deliver <target>`.
     ⚠ Last failure at 2026-12-11T08:03:23.893928+09:00: interrupted — recovered since
 
@@ -69,14 +69,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-19T17:32:00+09:00
+    Next run:  2026-12-19T18:33:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-19T17:31:31.633563+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-19T17:31:00+09:00)
-    Execution: completed  378f8164800e4761942899d18951ea6d
+    Last run:  2026-12-19T18:32:31.910861+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-19T18:32:00+09:00)
+    Execution: completed  5ae39fed09b345e5979b9ee576bfea8e
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
