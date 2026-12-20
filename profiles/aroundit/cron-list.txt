@@ -42,7 +42,7 @@ exit_code=0
     Dispatch:  on time (scheduled 2026-12-19T09:00:00+09:00)
     ⚠ Last failure at 2026-11-09T09:02:33.879962+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20505s. Credentials are still valid. — recovered since
 
-  d2348c1bdd04 [active]
+  d2348c1bdd04 [paused]
     Name:      세상모든이야기 마나미 출연·댓글 초안 모니터링
     Schedule:  every 360m
     Repeat:    ∞
@@ -66,14 +66,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-20T16:55:00+09:00
+    Next run:  2026-12-20T17:56:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-20T16:54:31.912410+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-20T16:54:00+09:00)
-    Execution: completed  d4da4d7f9aa74237814d7ab6a05579e1
+    Last run:  2026-12-20T17:55:31.889575+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-20T17:55:00+09:00)
+    Execution: completed  4c0bd5ab1f324037af781d2dae8f29a5
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
