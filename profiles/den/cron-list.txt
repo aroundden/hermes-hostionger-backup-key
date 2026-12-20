@@ -10,29 +10,56 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2026-12-21T07:14:18.691759+09:00
+    Next run:  2026-12-21T08:15:18.697123+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-21T05:13:47.383107+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-21T06:13:47.383107+09:00)
-    Execution: running  030a8aae813e41c6b198be7cf37eb17e
+    Last run:  2026-12-21T06:15:04.693537+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-21T07:15:04.693537+09:00)
+    Execution: running  2a10b7a44dff448890eef30e4f4eacee
     ⚠ Last failure at 2026-12-16T14:09:01.546537+09:00: Gateway shutdown (post-interrupt) killed the job's tool subprocess before the run finished. — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2026-12-21T06:28:19.393342+09:00
+    Next run:  2026-12-21T07:30:24.518391+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2026-12-21T05:58:19.393342+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-21T05:57:19.365957+09:00)
-    Execution: completed  222ddc802b124ec8a78586b1c10b6b48
-    ⚠ Last failure at 2026-12-08T07:00:23.803246+09:00: Script exited with code 1 — recovered since
+    Last run:  2026-12-21T07:00:24.518391+09:00  error: Script exited with code 1
+stderr:
+Traceback (most recent call last):
+  File "<string>", line 16, in <module>
+    exec(code, main.__dict__)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/insideden/.hermes/profiles/den/scripts/ticktick_agent_project_monitor.py", line 211, in <module>
+    main()
+    ~~~~^^
+  File "/Users/insideden/.hermes/profiles/den/scripts/ticktick_agent_project_monitor.py", line 106, in main
+    with urllib.request.urlopen(request, timeout=30) as response:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/insideden/.hermes/tools/python-3.14.9+20261021-darwin-arm64/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/insideden/.hermes/tools/python-3.14.9+20261021-darwin-arm64/lib/python3.14/urllib/request.py", line 493, in open
+    response = meth(req, response)
+  File "/Users/insideden/.hermes/tools/python-3.14.9+20261021-darwin-arm64/lib/python3.14/urllib/request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "/Users/insideden/.hermes/tools/python-3.14.9+20261021-darwin-arm64/lib/python3.14/urllib/request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/insideden/.hermes/tools/python-3.14.9+20261021-darwin-arm64/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "/Users/insideden/.hermes/tools/python-3.14.9+20261021-darwin-arm64/lib/python3.14/urllib/request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500:
+    Dispatch:  on time (scheduled 2026-12-21T06:59:19.422916+09:00)
+    Execution: failed  548b860168c34f51855371ea0a3956d1
+    ⚠ Last failure at 2026-12-21T07:00:24.518391+09:00: Script exited with code 1
 
   72963b1a5e65 [active]
     Name:      DEN Weekly Guest & Idea Brief
