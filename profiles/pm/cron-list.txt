@@ -10,15 +10,15 @@ exit_code=0
     Name:      Spidey 자동 업무 관리
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-21T04:11:31.076052+09:00
+    Next run:  2026-12-21T05:13:18.821629+09:00
     Deliver:   slack:D0CF7MG3JRK:1793925663.905169
     Script:    spidey_scan.py
     Timezone:  Asia/Seoul
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
-    Last run:  2026-12-21T04:10:31.076052+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-21T04:09:31.001984+09:00)
-    Execution: completed  aea33646227f4627b52f3afe70ef836b
-    ⚠ Last failure at 2026-12-16T14:09:58.338907+09:00: AttributeError: module 'hermes_cli.gateway_service_owner' has no attribute '_operation' — recovered since
+    Last run:  2026-12-21T05:12:18.821629+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-21T05:11:19.161509+09:00)
+    Execution: completed  27531b80a97f406aaf21293b85e26fca
+    ⚠ Last failure at 2026-12-21T04:47:46.924889+09:00: GatewayUnavailableError: Gateway draining: update_paused — recovered since
 
   255d5cdcc227 [active]
     Name:      Spidey 주말 자동화·반복 교정 제안

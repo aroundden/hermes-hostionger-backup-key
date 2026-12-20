@@ -1,5 +1,6 @@
 $ /Users/insideden/.hermes/hermes-agent/venv/bin/hermes doctor
-exit_code=1
+exit_code=124
+timed_out_after=20s
 
 
 ┌─────────────────────────────────────────────────────────┐
@@ -16,14 +17,14 @@ exit_code=1
   ✓ Python 3.11.15
   ✓ SQLite 3.53.1
     → SQLite source id: 2026-05-05 10:34:17 c88b22011a54b4f6fbd149e9f8e4…
-    → state.db: rollback journal mode (1.1 GB)
+    → state.db: rollback journal mode (1.2 GB)
   ⚠ cron/executions.db is in WAL mode (1020.0 KB) despite database.journal_mode=delete (the setting never applied: an existing WAL database is never live-downgraded. Stop every Hermes process for this profile, then run `hermes sessions set-journal-mode delete --db /Users/insideden/.hermes/profiles/den/cron/executions.db`)
     → cron/executions.db: no other process holds it right now — the offline conversion can run
   ⚠ projects.db is in WAL mode (44.0 KB) despite database.journal_mode=delete (the setting never applied: an existing WAL database is never live-downgraded. Stop every Hermes process for this profile, then run `hermes sessions set-journal-mode delete --db /Users/insideden/.hermes/profiles/den/projects.db`)
     → projects.db: no other process holds it right now — the offline conversion can run
   ⚠ verification_evidence.db is in WAL mode (40.0 KB) despite database.journal_mode=delete (the setting never applied: an existing WAL database is never live-downgraded. Stop every Hermes process for this profile, then run `hermes sessions set-journal-mode delete --db /Users/insideden/.hermes/profiles/den/verification_evidence.db`)
     → verification_evidence.db: no other process holds it right now — the offline conversion can run
-  ✓ Runtime venv staged (/Users/insideden/.hermes/installs/c338e82ec1104bfa/environments/ad77bc8c9c5f4c74a196d07e36467246/venv) (this process runs outside it)
+  ✓ Runtime venv staged (/Users/insideden/.hermes/installs/c338e82ec1104bfa/environments/1e49caea828842e68e841919f186ef0d/venv) (this process runs outside it)
   ✓ macOS TCC anchor active (/Users/insideden/.hermes/hermes-agent/venv/bin/python)
   ✓ macOS TCC signing identity is stable (identifier-pinned DR; grants survive rebuilds — for the strongest anchor, see `hermes desktop --setup-tcc-identity`)
     → If macOS still re-prompts for permissions (toggle shows ON): the stored grant is stale — run `tccutil reset ScreenCapture com.nousresearch.hermes` (repeat per affected service), toggle it ON in System Settings, then fully quit & relaunch Hermes once.
@@ -47,7 +48,7 @@ exit_code=1
   ✓ API key or custom endpoint configured (for provider 'openai-codex')
   ✓ ~/.hermes/profiles/den/config.yaml exists
   ✓ auxiliary task routing resolves: approval→openai-codex@chatgpt.com, background_review→openai-codex@chatgpt.com, compression→openai-codex@chatgpt.com, curator→openai-codex@chatgpt.com, goal_judge→openai-codex@chatgpt.com, kanban_decomposer→openai-codex@chatgpt.com, memory_query_rewrite→openai-codex@chatgpt.com, monitor→openai-codex@chatgpt.com, review→openai-codex@chatgpt.com, title_generation→openai-codex@chatgpt.com, triage_specifier→openai-codex@chatgpt.com
-  ✓ Config version up to date (v59)
+  ✓ Config version up to date (v60)
   ✓ No deprecated config keys or env vars
 
 ◆ Retired Model
@@ -82,18 +83,18 @@ exit_code=1
   ✓ ~/.hermes/profiles/den/memories/ directory exists
   ✓ MEMORY.md exists (529 chars)
   ✓ USER.md exists (345 chars)
-  ✓ ~/.hermes/profiles/den/state.db exists (4532 sessions)
+  ✓ ~/.hermes/profiles/den/state.db exists (4533 sessions)
     → state.db write-health probe skipped: store is held by a live writer and larger than 1 GB (run 'hermes doctor --fix' to probe it)
-    → state.db logical size 1.1 GB, 300,477 pages, 0 free, WAL 0 B
-    → 74,496 messages, 4,532 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 88787) serving profiles default, aroundit, den, omh-tui, pm, smd)
+    → state.db logical size 1.2 GB, 301,869 pages, 0 free, WAL 0 B
+    → 74,496 messages, 4,533 sessions, journal_mode=delete, 1 process(es) holding the DB open (the host gateway (PID 92311) serving profiles default, aroundit, den, omh-tui, pm, smd)
     → FTS tables: messages_fts, messages_fts_trigram
-  ⚠ state.db is large (1.1 GB) (consider enabling sessions.auto_prune in config.yaml to bound growth; run 'hermes sessions optimize-storage' offline (with the host gateway stopped) to compact FTS storage)
+  ⚠ state.db is large (1.2 GB) (consider enabling sessions.auto_prune in config.yaml to bound growth; run 'hermes sessions optimize-storage' offline (with the host gateway stopped) to compact FTS storage)
   ✓ ~/.hermes/profiles/den/cron/ store is writable
 
 ◆ Web Surface & Sessions
   ✓ standalone launchd com.nousresearch.hermes-den-remote (running); sessions relayed to the gateway
     → The old service stays in place; its chat sessions run in the gateway.
-    → Run `hermes -p den webapp` for the gateway's Webapp (gateway running); see what a move would do with `hermes -p den gateway migrate --backends --apply --dry-run` (changes nothing).
+    → Run `hermes -p den webapp` for the gateway's Webapp (gateway running); see what a move would do with `hermes -p den gateway migrate --backends` (changes nothing).
 
 ◆ Command Installation
   ✓ Hermes entry point exists (/Users/insideden/.hermes/hermes-agent/hermes)
@@ -105,9 +106,9 @@ exit_code=1
   ✓ Docker (optional)
   ✓ Node.js
   ✓ Chromium (/Users/insideden/.hermes/tools/chromium-1254/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing)
-  ✓ Root npm package deps (3 moderate vulnerabilities)
+  ✓ Root npm package deps (2 moderate vulnerabilities)
   ✓ web workspace deps (no known vulnerabilities)
-  ✓ ui-tui workspace deps (1 moderate vulnerability)
+  ✓ ui-tui workspace deps (no known vulnerabilities)
 
 ◆ API Connectivity
   Running 44 connectivity checks in parallel…
