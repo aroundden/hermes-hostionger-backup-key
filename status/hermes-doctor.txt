@@ -106,8 +106,10 @@ exit_code=1
   ✓ Node.js
   ✓ Chromium (/Users/insideden/.hermes/tools/chromium-1254/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing)
   ✓ Root npm package deps (2 moderate vulnerabilities)
-  ✓ web workspace deps (no known vulnerabilities)
-  ✓ ui-tui workspace deps (no known vulnerabilities)
+  ⚠ web workspace deps (0 critical, 1 high, 0 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+    →   ^ workspace audit includes runtime and build dependencies
+  ⚠ ui-tui workspace deps (0 critical, 1 high, 0 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+    →   ^ workspace audit includes runtime and build dependencies
 
 ◆ API Connectivity
   Running 44 connectivity checks in parallel…
@@ -172,11 +174,13 @@ exit_code=1
   ✓   smd: gateway running, gpt-6-sol
 
 ────────────────────────────────────────────────────────────
-  Found 3 issue(s) to address:
+  Found 5 issue(s) to address:
 
   1. state.db is large — enable sessions.auto_prune in config.yaml and run 'hermes sessions optimize-storage' offline (gateway stopped)
   2. Run 'hermes setup' to configure missing API keys for full tool access
-  3. Fix the Relay plugin configuration shown under NeMo Relay Plugins.
+  3. web workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  4. ui-tui workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  5. Fix the Relay plugin configuration shown under NeMo Relay Plugins.
 
   Tip: run 'hermes doctor --fix' to auto-fix what's possible.
 
