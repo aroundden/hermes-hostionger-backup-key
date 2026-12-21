@@ -10,14 +10,14 @@ exit_code=0
     Name:      Spidey 자동 업무 관리
     Schedule:  every 1m
     Repeat:    ∞
-    Next run:  2026-12-21T17:26:18.800909+09:00
+    Next run:  2026-12-21T18:28:18.737166+09:00
     Deliver:   slack:D0CF7MG3JRK:1793925663.905169
     Script:    spidey_scan.py
     Timezone:  Asia/Seoul
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
-    Last run:  2026-12-21T17:25:18.800909+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-21T17:24:18.673205+09:00)
-    Execution: completed  84559f20e5c545e4ad60ebd69b6c1e48
+    Last run:  2026-12-21T18:27:18.737166+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-21T18:26:18.732660+09:00)
+    Execution: completed  5eee5fece0e6496fb93f1cae41eb790d
     ⚠ Last failure at 2026-12-21T04:47:46.924889+09:00: GatewayUnavailableError: Gateway draining: update_paused — recovered since
 
   255d5cdcc227 [active]
@@ -31,6 +31,5 @@ exit_code=0
     Workdir:   /Users/insideden/.hermes/profiles/pm/scripts/spidey_manager
     Last run:  2026-12-20T09:02:38.344476+09:00  ok
     Dispatch:  on time (scheduled 2026-12-20T09:00:00+09:00)
-    Execution: completed  a63239b5cc3f4e8c8822feaa2205904b
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
