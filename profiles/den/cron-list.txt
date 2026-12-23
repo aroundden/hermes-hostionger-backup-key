@@ -10,28 +10,28 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2026-12-23T15:11:04.169936+09:00
+    Next run:  2026-12-23T16:12:04.199474+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-23T13:11:01.943634+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-23T14:11:01.943634+09:00)
-    Execution: running  c282332f1a554d12ac04b49d2a8e2492
+    Last run:  2026-12-23T14:12:01.821114+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-23T15:12:01.821114+09:00)
+    Execution: running  94f4bf26d12043b39eef429dba494f2d
     ⚠ Last failure at 2026-12-16T14:09:01.546537+09:00: Gateway shutdown (post-interrupt) killed the job's tool subprocess before the run finished. — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2026-12-23T14:16:04.937401+09:00
+    Next run:  2026-12-23T15:18:04.958576+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2026-12-23T13:46:04.937401+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-23T13:45:04.899132+09:00)
-    Execution: completed  496c341aed874331878abebfbb961b0a
+    Last run:  2026-12-23T14:48:04.958576+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-23T14:47:04.936607+09:00)
+    Execution: completed  4b5973a64a4c4cc2b01bd9a00fec6129
     ⚠ Last failure at 2026-12-21T22:30:24.517974+09:00: Script exited with code 1 — recovered since
 
   72963b1a5e65 [active]
@@ -51,13 +51,13 @@ exit_code=0
     Name:      새 녹음 요약
     Schedule:  0 9,15,21 * * *
     Repeat:    ∞
-    Next run:  2026-12-23T15:00:00+09:00
+    Next run:  2026-12-23T21:00:00+09:00
     Deliver:   origin
     Skills:    recording-intelligence-operations, second-brain-operations, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/den/scripts
-    Last run:  2026-12-23T09:01:43.922236+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-23T09:00:00+09:00)
-    Execution: completed  539ad9d1df5b4600aeaa669bf085020e
+    Last run:  2026-12-23T15:00:57.566663+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-23T15:00:00+09:00)
+    Execution: completed  a0a28e20475b4af09637079d0b209d3f
     ⚠ Last failure at 2026-11-08T15:00:49.758982+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 85409s. Credentials are still valid. — recovered since
 
   4624d933404b [active]
