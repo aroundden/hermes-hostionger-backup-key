@@ -40,7 +40,6 @@ exit_code=0
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
     Last run:  2026-12-23T09:02:18.014962+09:00  ok
     Dispatch:  on time (scheduled 2026-12-23T09:00:00+09:00)
-    Execution: completed  c5beaf2197204199b7ad9ce877e6db76
     ⚠ Last failure at 2026-11-09T09:02:33.879962+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20505s. Credentials are still valid. — recovered since
 
   d2348c1bdd04 [paused]
@@ -66,14 +65,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-24T01:23:00+09:00
+    Next run:  2026-12-24T02:24:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-24T01:22:05.095303+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-24T01:22:00+09:00)
-    Execution: completed  2772d1d56a3f4dc29f684e33d2d62759
+    Last run:  2026-12-24T02:23:05.397012+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-24T02:23:00+09:00)
+    Execution: completed  40564c2b0d794bf8ad86078efa89e103
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
