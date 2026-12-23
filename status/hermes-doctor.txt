@@ -1,6 +1,5 @@
 $ /Users/insideden/.hermes/hermes-agent/venv/bin/hermes doctor
-exit_code=124
-timed_out_after=20s
+exit_code=1
 
 
 ┌─────────────────────────────────────────────────────────┐
@@ -173,4 +172,16 @@ timed_out_after=20s
   ✓   omh-tui: gateway running, no alias
   ✓   pm: gateway running, gpt-6-sol
   ✓   smd: gateway running, gpt-6-sol
+
+────────────────────────────────────────────────────────────
+  Found 5 issue(s) to address:
+
+  1. state.db is large — enable sessions.auto_prune in config.yaml and run 'hermes sessions optimize-storage' offline (gateway stopped)
+  2. Run 'hermes setup' to configure missing API keys for full tool access
+  3. web workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  4. ui-tui workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  5. Fix the Relay plugin configuration shown under NeMo Relay Plugins.
+
+  Tip: run 'hermes doctor --fix' to auto-fix what's possible.
+
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
