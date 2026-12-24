@@ -10,28 +10,28 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2026-12-25T03:49:04.142599+09:00
+    Next run:  2026-12-25T04:50:04.228053+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-25T01:48:52.288258+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-25T02:48:52.288258+09:00)
-    Execution: running  bd887696b07b4191b03896a9e9ab3de9
+    Last run:  2026-12-25T02:49:51.608433+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-25T03:49:51.608433+09:00)
+    Execution: running  546200d8c73843eda760b7273ddcd9be
     ⚠ Last failure at 2026-12-16T14:09:01.546537+09:00: Gateway shutdown (post-interrupt) killed the job's tool subprocess before the run finished. — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2026-12-25T02:57:04.839172+09:00
+    Next run:  2026-12-25T03:59:05.049706+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2026-12-25T02:27:04.839172+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-25T02:26:04.974644+09:00)
-    Execution: completed  1c3ec0d0aa334b1b9ea4a78f59b5c41b
+    Last run:  2026-12-25T03:29:05.049706+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-25T03:28:05.043573+09:00)
+    Execution: completed  8796afa14abf42dfa2ad889d2bb69d15
     ⚠ Last failure at 2026-12-21T22:30:24.517974+09:00: Script exited with code 1 — recovered since
 
   72963b1a5e65 [active]
