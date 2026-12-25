@@ -51,13 +51,13 @@ SNS 확인 제한 — 라뜰리에 코리아 프로필 확인 불가  (2 failure
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-25T14:15:00+09:00
+    Next run:  2026-12-25T15:15:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-25T14:00:07.011635+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-25T14:00:00+09:00)
-    Execution: completed  b5918aadb9c7407d8ac36be9cfb3c978
+    Last run:  2026-12-25T15:00:06.991391+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-25T15:00:00+09:00)
+    Execution: completed  e42d500b2c7a47328d755364554dae9c
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
