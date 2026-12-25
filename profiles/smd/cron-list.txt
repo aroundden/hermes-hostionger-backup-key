@@ -10,54 +10,54 @@ exit_code=0
     Name:      SMD Daily Brief — 에스피식 아침 브리프
     Schedule:  30 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-25T09:30:00+09:00
+    Next run:  2026-12-28T09:30:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-24T09:31:43.910244+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-24T09:30:00+09:00)
-    Execution: completed  ff873ccd250b40ddab26f42c5acca62e
+    Last run:  2026-12-25T09:32:02.536738+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-25T09:30:00+09:00)
+    Execution: completed  08d5f1be066742f6a0be027cf8d78311
     ⚠ Last failure at 2026-11-09T09:30:48.092348+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 18811s. Credentials are still valid. — recovered since
 
   76303332d061 [active]
     Name:      SPC 매거진/SNS 업데이트 알림
     Schedule:  31 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-25T09:31:00+09:00
+    Next run:  2026-12-28T09:31:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, den-output-contract
     Script:    spc_social_watch_notify.py
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-24T09:36:54.125948+09:00  error: 📰 **SPC 매거진·SNS 업데이트 | 2026-12-24 (목)**
+    Last run:  2026-12-25T09:38:12.430465+09:00  error: SNS 신규 콘텐츠 5건 요약·형식 검사는 완료했으나, 분석 완료 ACK 단계에서 `Pending token changed; do not ACK another snapshot` 오류가 발생했습니다. ACK하지 않아 다음 감지에서 재시도됩니다.
 
-• SPC 매거진 — 던킨 ‘스윗 딜리버리’ 캠페인, 아이들의 일상에 달콤한 행복을 전하는 연말 나눔 소식 <https://www.smdnewsroom.co.kr/%eb%8d%98%ed%82%a8-%ec%8a%a4%ec%9c%97-%eb%94%9c%eb%a6%ac%eb%b2%84%eb%a6%ac-%ec%ba%a0%ed%8e%98%ec%9d%b8%ec%9c%bc%eb%a1%9c-%eb%94%b0%eb%9c%bb%ed%95%9c-%ec%97%b0%eb%a7%90-%eb%82%98/|원문 보기>
+📰 **SPC 매거진·SNS 업데이트 | 2026-12-25 (금)**
 
-• 해피포인트 — 12월 23일 신규 게시물, 이미지형 카드·텍스트 콘텐츠 <https://www.instagram.com/p/DhSKu9QkvRE/|원문 보기>
+• SPC 매거진 — 던킨 ‘스윗 딜리버리’ 캠페인, 아이들의 일상에 달콤한 행복을 전하는 연말 나눔 <https://www.smdnewsroom.co.kr/%eb%8d%98%ed%82%a8-%ec%8a%a4%ec%9c%97-%eb%94%9c%eb%a6%ac%eb%b2%84%eb%a6%ac-%ec%ba%a0%ed%8e%98%ec%9d%b8%ec%9c%bc%eb%a1%9c-%eb%94%b0%eb%9c%bb%ed%95%9c-%ec%97%b0%eb%a7%90-%eb%82%98/|원문 보기>
 
-• 파리바게뜨 — 12월 22일 신규 게시물, 이미지형 카드·텍스트 콘텐츠 <https://www.instagram.com/p/DhSC_x8EtNo/|원문 보기>
+• 해피포인트·파리바게뜨 — 12월 22~23일 카드형 이미지 콘텐츠 <https://www.instagram.com/p/DhSKu9QkvRE/|해피포인트 원문> · <https://www.instagram.com/p/DhSC_x8EtNo/|파리바게뜨 원문>
 
-• 파리바게뜨 베트남·라그릴리아 — 12월 23일 바게트·케이크·페이스트리 이미지 게시물, 12월 22일 파스타·차우멘·야채·소스·국수·스파게티 이미지 게시물 <https://www.instagram.com/p/DhSl0yVnXzX/|파리바게뜨 베트남> · <https://www.instagram.com/p/DhR3ndPBNji/|라그릴리아>
+• 파리바게뜨 베트남 — 바게트·케이크·페이스트리 중심 제품 이미지 콘텐츠 <https://www.instagram.com/p/DhSl0yVnXzX/|원문 보기>
 
-• 배스킨라빈스 — 12월 23일 진저브레드 쿠키·케이크·과일 케이크 이미지 게시물 <https://www.instagram.com/p/DhSQhPwI4d6/|원문 보기>
+• 라그릴리아 — 파스타·차우멘·채소·소스 등 메뉴 이미지 콘텐츠 <https://www.instagram.com/p/DhR3ndPBNji/|원문 보기>
 
-SNS 확인 제한 — 라뜰리에 코리아 프로필 이용 불가로 신규 게시물 확인 제한
+• 배스킨라빈스 — 진저브레드 쿠키·케이크·과일 케이크 이미지 콘텐츠 <https://www.instagram.com/p/DhSQhPwI4d6/|원문 보기>
 
-ACK 실패: 대기 중인 스냅샷 토큰이 변경되어 이번 감지 결과를 확인 완료 처리하지 못함.
-    Dispatch:  on time (scheduled 2026-12-24T09:31:00+09:00)
-    Execution: failed  09c70dff1cd34d189eb75a7649c49dad
-    ⚠ Last failure at 2026-12-24T09:36:54.125948+09:00: 📰 **SPC 매거진·SNS 업데이트 | 2026-12-24 (목)**
+SNS 확인 제한 — 라뜰리에 코리아 프로필 확인 불가  (2 failures in a row)
+    Dispatch:  on time (scheduled 2026-12-25T09:31:00+09:00)
+    Execution: failed  2300c86c234549aa94ff87c88ae4fba3
+    ⚠ Last failure at 2026-12-25T09:38:12.430465+09:00: SNS 신규 콘텐츠 5건 요약·형식 검사는 완료했으나, 분석 완료 ACK 단계에서 `Pending token changed; do not ACK another snapshot` 오류가 발생했습니다. ACK하지 않아…
 
   d6df4f1599af [active]
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-25T09:00:00+09:00
+    Next run:  2026-12-25T10:00:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-24T17:45:04.485713+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-24T17:45:00+09:00)
-    Execution: completed  8b1be308489b49b4b3483ef44efe3d0d
+    Last run:  2026-12-25T09:45:06.663301+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-25T09:45:00+09:00)
+    Execution: completed  065dd4b1628148b0928e30149d3a0a37
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
