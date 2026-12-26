@@ -1,6 +1,6 @@
 {
   "note": "Slim manifest: key Hermes configuration/extension files only; excludes source checkout, logs, sessions, DBs, token/auth files, venv/node_modules.",
-  "count": 57601,
+  "count": 57582,
   "files": [
     {
       "path": "SOUL.md",
@@ -85,7 +85,7 @@
     {
       "path": "cron/.tick.lock",
       "size": 0,
-      "mtime": 1798321427
+      "mtime": 1798325087
     },
     {
       "path": "cron/dispatch_held.json",
@@ -1135,12 +1135,12 @@
     {
       "path": "cron/ticker_heartbeat",
       "size": 22,
-      "mtime": 1798321427
+      "mtime": 1798325087
     },
     {
       "path": "cron/ticker_last_success",
       "size": 17,
-      "mtime": 1798321427
+      "mtime": 1798325087
     },
     {
       "path": "cron/usage_audit.jsonl",
@@ -6895,7 +6895,7 @@
     {
       "path": "profiles/aroundit/.mcp-discovery.lock",
       "size": 0,
-      "mtime": 1798243253
+      "mtime": 1798324967
     },
     {
       "path": "profiles/aroundit/.skills_prompt_snapshot.json",
@@ -7285,7 +7285,7 @@
     {
       "path": "profiles/aroundit/auth.lock",
       "size": 0,
-      "mtime": 1798243338
+      "mtime": 1798325056
     },
     {
       "path": "profiles/aroundit/automation/kmong/validation.md",
@@ -11525,7 +11525,7 @@
     {
       "path": "profiles/aroundit/cache/oauth_heal_clean.json",
       "size": 1332,
-      "mtime": 1798243338
+      "mtime": 1798325056
     },
     {
       "path": "profiles/aroundit/cache/openrouter_curated_catalog.json",
@@ -11574,8 +11574,8 @@
     },
     {
       "path": "profiles/aroundit/cache/prompt_cache_routes.json",
-      "size": 1294,
-      "mtime": 1798243308
+      "size": 1295,
+      "mtime": 1798322336
     },
     {
       "path": "profiles/aroundit/cache/pruned/20261111_011917_4efc8ec9_20261129T165150Z_read_file_d70adef8.json",
@@ -15360,12 +15360,27 @@
     {
       "path": "profiles/aroundit/cache/scratch/.last_prune",
       "size": 0,
-      "mtime": 1798319785
+      "mtime": 1798323403
     },
     {
       "path": "profiles/aroundit/cache/scratch/gmail_deadline_20261226.json",
       "size": 1303,
       "mtime": 1798243331
+    },
+    {
+      "path": "profiles/aroundit/cache/scratch/gmail_feedback_finish_20261227.py",
+      "size": 1927,
+      "mtime": 1798322961
+    },
+    {
+      "path": "profiles/aroundit/cache/scratch/gmail_observe_run.py",
+      "size": 3060,
+      "mtime": 1798325104
+    },
+    {
+      "path": "profiles/aroundit/cache/scratch/gmail_run_20261227.py",
+      "size": 6853,
+      "mtime": 1798322903
     },
     {
       "path": "profiles/aroundit/cache/spillover/call_18f5073986844d20bb42b3cb9e028d58.txt",
@@ -15406,121 +15421,6 @@
       "path": "profiles/aroundit/cache/stella-register.py",
       "size": 3355,
       "mtime": 1789544192
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797639975-88787-b6f0.log",
-      "size": 101657,
-      "mtime": 1797639977
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797641090-88787-e8b0.log",
-      "size": 99261,
-      "mtime": 1797641091
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797642254-88787-fe10.log",
-      "size": 76894,
-      "mtime": 1797642255
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797645490-88787-eb10.log",
-      "size": 94293,
-      "mtime": 1797645491
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797646553-88787-f360.log",
-      "size": 98107,
-      "mtime": 1797646554
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797649809-88787-f360.log",
-      "size": 103055,
-      "mtime": 1797649810
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797650896-88787-f6f0.log",
-      "size": 179570,
-      "mtime": 1797650896
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797651969-88787-ec40.log",
-      "size": 108670,
-      "mtime": 1797651971
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797657504-88787-6650.log",
-      "size": 108208,
-      "mtime": 1797657506
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797658643-88787-43e0.log",
-      "size": 82505,
-      "mtime": 1797658643
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797659708-88787-68b0.log",
-      "size": 103995,
-      "mtime": 1797659709
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797660785-88787-5350.log",
-      "size": 100562,
-      "mtime": 1797660786
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797661917-88787-7e10.log",
-      "size": 125259,
-      "mtime": 1797661917
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797665416-88787-4e90.log",
-      "size": 104148,
-      "mtime": 1797665417
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797666485-88787-55b0.log",
-      "size": 92927,
-      "mtime": 1797666485
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797667593-88787-7ce0.log",
-      "size": 151570,
-      "mtime": 1797667593
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797668634-88787-68b0.log",
-      "size": 139367,
-      "mtime": 1797668634
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797673094-88787-d60.log",
-      "size": 121714,
-      "mtime": 1797673095
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797674207-88787-c30.log",
-      "size": 96628,
-      "mtime": 1797674207
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797676432-88787-1cd0.log",
-      "size": 112655,
-      "mtime": 1797676432
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797677689-88787-7a80.log",
-      "size": 97807,
-      "mtime": 1797677689
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797679063-88787-640.log",
-      "size": 56883,
-      "mtime": 1797679063
-    },
-    {
-      "path": "profiles/aroundit/cache/terminal-output/out-1797680085-88787-3820.log",
-      "size": 74431,
-      "mtime": 1797680086
     },
     {
       "path": "profiles/aroundit/cache/terminal-output/out-1797894220-92311-23f0.log",
@@ -15636,6 +15536,11 @@
       "path": "profiles/aroundit/cache/terminal-output/out-1797929331-92311-cc30.log",
       "size": 86872,
       "mtime": 1797929332
+    },
+    {
+      "path": "profiles/aroundit/cache/terminal-output/out-1798322803-2225-640.log",
+      "size": 78701,
+      "mtime": 1798322803
     },
     {
       "path": "profiles/aroundit/cache/tool_discovery_cache.json",
@@ -19615,7 +19520,7 @@
     {
       "path": "profiles/aroundit/context_length_cache.yaml.lock",
       "size": 0,
-      "mtime": 1798243253
+      "mtime": 1798322328
     },
     {
       "path": "profiles/aroundit/cron/.fire-17f96a21592656b383e092aa614b516b.lock",
@@ -19715,7 +19620,7 @@
     {
       "path": "profiles/aroundit/cron/.tick.lock",
       "size": 0,
-      "mtime": 1798321427
+      "mtime": 1798325087
     },
     {
       "path": "profiles/aroundit/cron/catch_up_occurrences",
@@ -19724,8 +19629,8 @@
     },
     {
       "path": "profiles/aroundit/cron/deliveries.db",
-      "size": 1040384,
-      "mtime": 1798243357
+      "size": 1056768,
+      "mtime": 1798322981
     },
     {
       "path": "profiles/aroundit/cron/dispatch_held.json",
@@ -19735,12 +19640,12 @@
     {
       "path": "profiles/aroundit/cron/executions.db",
       "size": 1093632,
-      "mtime": 1798321428
+      "mtime": 1798325113
     },
     {
       "path": "profiles/aroundit/cron/jobs.json",
-      "size": 45132,
-      "mtime": 1798321428
+      "size": 44967,
+      "mtime": 1798325113
     },
     {
       "path": "profiles/aroundit/cron/jobs.json.pre-claude-20261108",
@@ -19763,254 +19668,254 @@
       "mtime": 1786855756
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_05-54-48.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-55-48.md",
       "size": 230,
-      "mtime": 1798318488
+      "mtime": 1798322148
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_05-55-48.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-56-48.md",
       "size": 230,
-      "mtime": 1798318548
+      "mtime": 1798322208
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_05-56-48.md",
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-57-48.md",
       "size": 230,
-      "mtime": 1798318608
+      "mtime": 1798322268
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_05-57-48.md",
-      "size": 230,
-      "mtime": 1798318668
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-58-48.md",
+      "size": 176,
+      "mtime": 1798322328
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_05-58-48.md",
-      "size": 230,
-      "mtime": 1798318728
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-59-48.md",
+      "size": 176,
+      "mtime": 1798322388
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_05-59-48.md",
-      "size": 230,
-      "mtime": 1798318788
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-00-48.md",
+      "size": 176,
+      "mtime": 1798322448
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-00-48.md",
-      "size": 230,
-      "mtime": 1798318848
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-01-48.md",
+      "size": 176,
+      "mtime": 1798322508
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-01-48.md",
-      "size": 230,
-      "mtime": 1798318908
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-02-48.md",
+      "size": 176,
+      "mtime": 1798322568
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-02-48.md",
-      "size": 230,
-      "mtime": 1798318968
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-03-48.md",
+      "size": 176,
+      "mtime": 1798322628
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-03-48.md",
-      "size": 230,
-      "mtime": 1798319028
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-04-48.md",
+      "size": 176,
+      "mtime": 1798322688
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-04-48.md",
-      "size": 230,
-      "mtime": 1798319088
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-05-48.md",
+      "size": 176,
+      "mtime": 1798322748
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-05-48.md",
-      "size": 230,
-      "mtime": 1798319148
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-06-48.md",
+      "size": 176,
+      "mtime": 1798322808
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-06-48.md",
-      "size": 230,
-      "mtime": 1798319208
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-07-48.md",
+      "size": 176,
+      "mtime": 1798322868
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-07-48.md",
-      "size": 230,
-      "mtime": 1798319268
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-08-48.md",
+      "size": 176,
+      "mtime": 1798322928
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-08-48.md",
-      "size": 230,
-      "mtime": 1798319328
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-09-48.md",
+      "size": 176,
+      "mtime": 1798322988
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-09-48.md",
-      "size": 230,
-      "mtime": 1798319388
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-10-48.md",
+      "size": 176,
+      "mtime": 1798323048
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-10-48.md",
-      "size": 230,
-      "mtime": 1798319448
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-11-48.md",
+      "size": 176,
+      "mtime": 1798323108
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-11-48.md",
-      "size": 230,
-      "mtime": 1798319508
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-12-48.md",
+      "size": 176,
+      "mtime": 1798323168
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-12-48.md",
-      "size": 230,
-      "mtime": 1798319568
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-13-48.md",
+      "size": 176,
+      "mtime": 1798323228
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-13-48.md",
-      "size": 230,
-      "mtime": 1798319628
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-14-48.md",
+      "size": 176,
+      "mtime": 1798323288
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-14-48.md",
-      "size": 230,
-      "mtime": 1798319688
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-15-48.md",
+      "size": 176,
+      "mtime": 1798323348
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-15-48.md",
-      "size": 230,
-      "mtime": 1798319748
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-16-48.md",
+      "size": 176,
+      "mtime": 1798323408
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-16-48.md",
-      "size": 230,
-      "mtime": 1798319808
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-17-48.md",
+      "size": 176,
+      "mtime": 1798323468
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-17-48.md",
-      "size": 230,
-      "mtime": 1798319868
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-18-48.md",
+      "size": 176,
+      "mtime": 1798323528
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-18-48.md",
-      "size": 230,
-      "mtime": 1798319928
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-19-48.md",
+      "size": 176,
+      "mtime": 1798323588
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-19-48.md",
-      "size": 230,
-      "mtime": 1798319988
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-20-48.md",
+      "size": 176,
+      "mtime": 1798323648
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-20-48.md",
-      "size": 230,
-      "mtime": 1798320048
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-21-48.md",
+      "size": 176,
+      "mtime": 1798323708
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-21-48.md",
-      "size": 230,
-      "mtime": 1798320108
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-22-48.md",
+      "size": 176,
+      "mtime": 1798323768
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-22-48.md",
-      "size": 230,
-      "mtime": 1798320168
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-23-48.md",
+      "size": 176,
+      "mtime": 1798323828
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-23-48.md",
-      "size": 230,
-      "mtime": 1798320228
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-24-48.md",
+      "size": 176,
+      "mtime": 1798323888
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-24-48.md",
-      "size": 230,
-      "mtime": 1798320288
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-25-48.md",
+      "size": 176,
+      "mtime": 1798323948
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-25-48.md",
-      "size": 230,
-      "mtime": 1798320348
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-26-48.md",
+      "size": 176,
+      "mtime": 1798324008
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-26-48.md",
-      "size": 230,
-      "mtime": 1798320408
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-27-48.md",
+      "size": 176,
+      "mtime": 1798324068
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-27-48.md",
-      "size": 230,
-      "mtime": 1798320468
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-28-48.md",
+      "size": 176,
+      "mtime": 1798324128
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-28-48.md",
-      "size": 230,
-      "mtime": 1798320528
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-29-48.md",
+      "size": 176,
+      "mtime": 1798324188
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-29-48.md",
-      "size": 230,
-      "mtime": 1798320588
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-30-48.md",
+      "size": 176,
+      "mtime": 1798324248
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-30-48.md",
-      "size": 230,
-      "mtime": 1798320648
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-31-48.md",
+      "size": 176,
+      "mtime": 1798324308
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-31-48.md",
-      "size": 230,
-      "mtime": 1798320708
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-32-48.md",
+      "size": 176,
+      "mtime": 1798324368
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-32-48.md",
-      "size": 230,
-      "mtime": 1798320768
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-33-48.md",
+      "size": 176,
+      "mtime": 1798324428
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-33-48.md",
-      "size": 230,
-      "mtime": 1798320828
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-34-48.md",
+      "size": 176,
+      "mtime": 1798324488
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-34-48.md",
-      "size": 230,
-      "mtime": 1798320888
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-35-48.md",
+      "size": 176,
+      "mtime": 1798324548
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-35-48.md",
-      "size": 230,
-      "mtime": 1798320948
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-36-48.md",
+      "size": 176,
+      "mtime": 1798324608
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-36-48.md",
-      "size": 230,
-      "mtime": 1798321008
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-37-48.md",
+      "size": 176,
+      "mtime": 1798324668
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-37-48.md",
-      "size": 230,
-      "mtime": 1798321068
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-38-48.md",
+      "size": 176,
+      "mtime": 1798324728
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-38-48.md",
-      "size": 230,
-      "mtime": 1798321128
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-39-48.md",
+      "size": 176,
+      "mtime": 1798324788
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-39-48.md",
-      "size": 230,
-      "mtime": 1798321188
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-40-48.md",
+      "size": 176,
+      "mtime": 1798324848
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-40-48.md",
-      "size": 230,
-      "mtime": 1798321248
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-41-48.md",
+      "size": 176,
+      "mtime": 1798324908
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-41-48.md",
-      "size": 230,
-      "mtime": 1798321308
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-42-48.md",
+      "size": 176,
+      "mtime": 1798324968
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-42-48.md",
-      "size": 230,
-      "mtime": 1798321368
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-43-48.md",
+      "size": 176,
+      "mtime": 1798325028
     },
     {
-      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_06-43-48.md",
-      "size": 230,
-      "mtime": 1798321428
+      "path": "profiles/aroundit/cron/output/1051bb54e8ea/2026-12-27_07-44-48.md",
+      "size": 176,
+      "mtime": 1798325088
     },
     {
       "path": "profiles/aroundit/cron/output/43c8a15ce3ba/2026-10-12_11-04-20.md",
@@ -20583,21 +20488,6 @@
       "mtime": 1798074167
     },
     {
-      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-19_17-44-32.md",
-      "size": 147552,
-      "mtime": 1797669872
-    },
-    {
-      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-19_18-02-46.md",
-      "size": 147552,
-      "mtime": 1797670966
-    },
-    {
-      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-19_18-21-00.md",
-      "size": 147552,
-      "mtime": 1797672060
-    },
-    {
       "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-19_18-39-20.md",
       "size": 147552,
       "mtime": 1797673160
@@ -20831,6 +20721,21 @@
       "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-22_19-18-21.md",
       "size": 150192,
       "mtime": 1797934701
+    },
+    {
+      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-27_07-09-36.md",
+      "size": 149039,
+      "mtime": 1798322976
+    },
+    {
+      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-27_07-27-15.md",
+      "size": 147550,
+      "mtime": 1798324035
+    },
+    {
+      "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/2026-12-27_07-45-13.md",
+      "size": 147550,
+      "mtime": 1798325113
     },
     {
       "path": "profiles/aroundit/cron/output/a74bb2d8bc4c/monitor_last_output.txt",
@@ -21105,17 +21010,17 @@
     {
       "path": "profiles/aroundit/cron/ticker_heartbeat",
       "size": 22,
-      "mtime": 1798321427
+      "mtime": 1798325087
     },
     {
       "path": "profiles/aroundit/cron/ticker_last_success",
-      "size": 18,
-      "mtime": 1798321427
+      "size": 17,
+      "mtime": 1798325087
     },
     {
       "path": "profiles/aroundit/cron/usage_audit.jsonl",
-      "size": 3118090,
-      "mtime": 1798243354
+      "size": 3119023,
+      "mtime": 1798325112
     },
     {
       "path": "profiles/aroundit/desktop/interrupted_turns.json.lock",
@@ -21324,8 +21229,8 @@
     },
     {
       "path": "profiles/aroundit/gmail-events/bridge-health.json",
-      "size": 113,
-      "mtime": 1798321428
+      "size": 56,
+      "mtime": 1798325088
     },
     {
       "path": "profiles/aroundit/gmail-events/bridge-recovery-handoff-20260928.md",
@@ -21500,7 +21405,7 @@
     {
       "path": "profiles/aroundit/mcp-tokens/clobe.client-binding.lock",
       "size": 0,
-      "mtime": 1798293898
+      "mtime": 1798322736
     },
     {
       "path": "profiles/aroundit/mcp-tokens/clobe.client.json",
@@ -21509,8 +21414,8 @@
     },
     {
       "path": "profiles/aroundit/mcp-tokens/clobe.json",
-      "size": 664,
-      "mtime": 1798293898
+      "size": 665,
+      "mtime": 1798322736
     },
     {
       "path": "profiles/aroundit/mcp-tokens/clobe.json.refresh.lock",
@@ -22810,7 +22715,7 @@
     {
       "path": "profiles/aroundit/omh/memory/prefetch_receipt.json",
       "size": 2750,
-      "mtime": 1798243254
+      "mtime": 1798324968
     },
     {
       "path": "profiles/aroundit/omh/memory/principal.key",
@@ -22889,23 +22794,23 @@
     },
     {
       "path": "profiles/aroundit/omh/runtime/approval-bypass.json",
-      "size": 426,
-      "mtime": 1798243253
+      "size": 617,
+      "mtime": 1798324968
     },
     {
       "path": "profiles/aroundit/omh/runtime/awareness_delivery.json",
       "size": 9787,
-      "mtime": 1798243254
+      "mtime": 1798324968
     },
     {
       "path": "profiles/aroundit/omh/runtime/engagement-nudges.json",
       "size": 13861,
-      "mtime": 1798074136
+      "mtime": 1798325079
     },
     {
       "path": "profiles/aroundit/omh/runtime/plugin-session-end.json",
       "size": 356,
-      "mtime": 1798243354
+      "mtime": 1798325112
     },
     {
       "path": "profiles/aroundit/omh/runtime/research_receipts/.20261006_145632_8d132362-6046f258a970817c.jsonl.lock",
@@ -23034,8 +22939,8 @@
     },
     {
       "path": "profiles/aroundit/omh/runtime/tool-bursts.json",
-      "size": 22306,
-      "mtime": 1798243344
+      "size": 22338,
+      "mtime": 1798325111
     },
     {
       "path": "profiles/aroundit/omh/runtime/update-baseline.json",
@@ -25000,6 +24905,101 @@
     {
       "path": "profiles/aroundit/plugins/omh/tool_bursts.py",
       "size": 99460,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/toolcall_rule_faults.py",
+      "size": 6748,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/toolcall_rules.py",
+      "size": 16638,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/__init__.py",
+      "size": 3777,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/agent_board_tool.py",
+      "size": 6720,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/capability_families.json",
+      "size": 10038,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/capability_impact.py",
+      "size": 2916,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/capability_tool.py",
+      "size": 41780,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/chat_tool.py",
+      "size": 20393,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/context_tool.py",
+      "size": 4459,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/dag_tool.py",
+      "size": 97057,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/decision_gate_tool.py",
+      "size": 5921,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/delegate_route_tool.py",
+      "size": 81282,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/document_plan_tool.py",
+      "size": 14591,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/evidence_tool.py",
+      "size": 29286,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/hud_tool.py",
+      "size": 3258,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/jev_ask_tool.py",
+      "size": 26742,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/loop_tool.py",
+      "size": 10688,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/lsp_nav_tool.py",
+      "size": 24478,
+      "mtime": 1795851809
+    },
+    {
+      "path": "profiles/aroundit/plugins/omh/tools/memory_tool.py",
+      "size": 101835,
       "mtime": 1795851809
     }
   ],
