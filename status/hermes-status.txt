@@ -1,5 +1,6 @@
 $ /Users/insideden/.hermes/hermes-agent/venv/bin/hermes status --all
-exit_code=0
+exit_code=124
+timed_out_after=30s
 
 
 ┌─────────────────────────────────────────────────────────┐
@@ -99,11 +100,4 @@ exit_code=0
   Jobs:         5 active, 8 total
 
 ◆ Sessions
-  Active:       152 session(s)
-  Last activity:   2026-12-20
-
-────────────────────────────────────────────────────────────
-  Run 'hermes doctor' for detailed diagnostics
-  Run 'hermes setup' to configure
-
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
