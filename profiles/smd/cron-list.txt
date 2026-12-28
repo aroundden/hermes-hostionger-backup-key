@@ -10,13 +10,13 @@ exit_code=0
     Name:      SMD Daily Brief — 에스피식 아침 브리프
     Schedule:  30 9 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-28T09:30:00+09:00
+    Next run:  2026-12-29T09:30:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Workdir:   /Users/insideden/workspace/spsik-automation
-    Last run:  2026-12-25T09:32:02.536738+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-25T09:30:00+09:00)
-    Execution: completed  08d5f1be066742f6a0be027cf8d78311
+    Last run:  2026-12-28T09:32:41.198608+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-28T09:30:00+09:00)
+    Execution: completed  9ef3a505b80746d9b4f1009d178ceac5
     ⚠ Last failure at 2026-11-09T09:30:48.092348+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 18811s. Credentials are still valid. — recovered since
 
   76303332d061 [paused]
@@ -51,13 +51,13 @@ SNS 확인 제한 — 라뜰리에 코리아 프로필 확인 불가  (2 failure
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-28T09:30:00+09:00
+    Next run:  2026-12-28T10:30:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-28T09:15:49.494692+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-28T09:15:00+09:00)
-    Execution: completed  df00ad617eb043dfb128934104c7c769
+    Last run:  2026-12-28T10:15:49.671003+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-28T10:15:00+09:00)
+    Execution: completed  101b58de0cbf45bc9ca96954210d54a4
     ⚠ Last failure at 2026-11-09T09:00:53.934179+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 20605s. Credentials are still valid. — recovered since
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
