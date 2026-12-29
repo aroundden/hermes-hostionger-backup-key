@@ -51,13 +51,13 @@ SNS 확인 제한 — 라뜰리에 코리아 프로필 확인 불가  (2 failure
     Name:      광고주 시트 변경 알림 — 평일 09:00–17:30 / 15분 조회
     Schedule:  */15 9-17 * * 1-5
     Repeat:    ∞
-    Next run:  2026-12-29T16:00:00+09:00
+    Next run:  2026-12-29T17:00:00+09:00
     Deliver:   slack:C0BJDF8693K
     Skills:    content-operations-briefings, google-workspace, den-output-contract
     Script:    advertiser_sheet_watch.py
-    Last run:  2026-12-29T15:45:52.499551+09:00  error: RuntimeError: HTTP 400: The 'gpt-5.6-sol' model is not supported when using Codex with a ChatGPT account.  (28 failures in a row)
-    Dispatch:  on time (scheduled 2026-12-29T15:45:00+09:00)
-    Execution: failed  8d6663e10e424348b0f7e005c6ba7276
-    ⚠ Last failure at 2026-12-29T15:45:52.499551+09:00: RuntimeError: HTTP 400: The 'gpt-5.6-sol' model is not supported when using Codex with a ChatGPT account.
+    Last run:  2026-12-29T16:45:53.113480+09:00  error: RuntimeError: HTTP 400: The 'gpt-5.6-sol' model is not supported when using Codex with a ChatGPT account.  (32 failures in a row)
+    Dispatch:  on time (scheduled 2026-12-29T16:45:00+09:00)
+    Execution: failed  5da16f07af5b49b991c12871e67dcdb4
+    ⚠ Last failure at 2026-12-29T16:45:53.113480+09:00: RuntimeError: HTTP 400: The 'gpt-5.6-sol' model is not supported when using Codex with a ChatGPT account.
 
 the dependency environment is built for Python 3.14, but this process runs Python 3.11; keeping this interpreter's own packages (start Hermes on Python 3.14 to use them)
