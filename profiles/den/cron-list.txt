@@ -10,28 +10,28 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2026-12-30T06:07:47.158109+09:00
+    Next run:  2026-12-30T07:09:47.150103+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2026-12-30T04:06:47.728515+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-30T05:06:47.728515+09:00)
-    Execution: running  88fd82bb2e6f49b898cd3f3338132a59
+    Last run:  2026-12-30T05:08:50.274918+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-30T06:08:50.274918+09:00)
+    Execution: running  3bf05adaca8d4e79a044603389b20b3e
     ⚠ Last failure at 2026-12-16T14:09:01.546537+09:00: Gateway shutdown (post-interrupt) killed the job's tool subprocess before the run finished. — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2026-12-30T05:22:48.017604+09:00
+    Next run:  2026-12-30T06:24:47.922502+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2026-12-30T04:52:48.017604+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-30T04:51:47.861123+09:00)
-    Execution: completed  0f4b1387c53b439d9b59ac9ada4ba21f
+    Last run:  2026-12-30T05:54:47.922502+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-30T05:53:47.952863+09:00)
+    Execution: completed  6ad049b4b7d44f989bfed1a075519adf
     ⚠ Last failure at 2026-12-21T22:30:24.517974+09:00: Script exited with code 1 — recovered since
 
   72963b1a5e65 [active]
@@ -64,15 +64,17 @@ exit_code=0
     Name:      TickTick Member Worklog 마감순 정렬
     Schedule:  0 6 * * *
     Repeat:    ∞
-    Next run:  2026-12-30T06:00:00+09:00
+    Next run:  2026-12-31T06:00:00+09:00
     Deliver:   local
     Script:    ticktick_worklog_deadline_sort.py
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/den/scripts
-    Last run:  2026-12-29T06:00:50.337645+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-29T06:00:00+09:00)
-    Execution: completed  93563af8d8744f6ea1a63d29c8b79f68
-    ⚠ Last failure at 2026-12-22T06:00:20.920717+09:00: Script exited with code 1 — recovered since
+    Last run:  2026-12-30T06:00:52.994235+09:00  error: Script exited with code 1
+stderr:
+TickTick HTTP 500: {"errorId":"cpltkppp@erver-15","errorCode":"unknown_exception","errorMessage":"An unexpected error occurred. Please contact support with the errorId.","data":null}
+    Dispatch:  on time (scheduled 2026-12-30T06:00:00+09:00)
+    Execution: failed  a1c6b841539040dfa3ef5013ad779661
+    ⚠ Last failure at 2026-12-30T06:00:52.994235+09:00: Script exited with code 1
 
   895a3b5fe3f6 [paused]
     Name:      Obsidian 주간 지식 업데이트
