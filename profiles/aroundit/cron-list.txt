@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-29T19:08:47.132689+09:00
+    Next run:  2026-12-29T20:05:17.063813+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-29T18:38:18.465752+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-29T18:53:18.465752+09:00)
-    Execution: running  a88c3e3767c7466eac9cd9fa81526b12
+    Last run:  2026-12-29T19:50:17.063813+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-29T19:47:26.985134+09:00)
+    Execution: completed  bfb34683a8c84e92abe96fb7819fa43d
     ⚠ Last failure at 2026-12-22T19:18:21.905345+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 387532s. Credentials are still valid. — recovered since
 
   a4642e1093eb [active]
@@ -67,14 +67,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-29T18:55:00+09:00
+    Next run:  2026-12-29T19:56:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-29T18:54:48.285843+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-29T18:54:00+09:00)
-    Execution: completed  553522abea7343b380a1cf8c245c7742
+    Last run:  2026-12-29T19:55:48.223341+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-29T19:55:00+09:00)
+    Execution: completed  a552d71750b84a0e82716d23c63e7737
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
