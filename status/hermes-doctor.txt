@@ -105,10 +105,11 @@ exit_code=1
   ✓ Docker (optional)
   ✓ Node.js
   ✓ Chromium (/Users/insideden/.hermes/tools/chromium-1254/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing)
-  ✓ Root npm package deps (3 moderate vulnerabilities)
+  ⚠ Root npm package deps (0 critical, 1 high, 3 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+    →   ^ runtime dependency tree; report/pin the fix in pnpm-lock.yaml — see #116774
   ⚠ web workspace deps (0 critical, 1 high, 0 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
     →   ^ workspace audit includes runtime and build dependencies
-  ⚠ ui-tui workspace deps (0 critical, 1 high, 0 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
+  ⚠ ui-tui workspace deps (0 critical, 3 high, 0 moderate — fix is an upstream lockfile bump — a local manual fix does not persist (the next `hermes update` reinstalls from the committed lockfile))
     →   ^ workspace audit includes runtime and build dependencies
 
 ◆ API Connectivity
@@ -174,13 +175,14 @@ exit_code=1
   ✓   smd: gateway running, gpt-6-sol
 
 ────────────────────────────────────────────────────────────
-  Found 5 issue(s) to address:
+  Found 6 issue(s) to address:
 
   1. state.db is large — enable sessions.auto_prune in config.yaml and run 'hermes sessions optimize-storage' offline (gateway stopped)
   2. Run 'hermes setup' to configure missing API keys for full tool access
-  3. web workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
-  4. ui-tui workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
-  5. Fix the Relay plugin configuration shown under NeMo Relay Plugins.
+  3. Root npm package has 4 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  4. web workspace has 1 npm vulnerability; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  5. ui-tui workspace has 3 npm vulnerabilities; wait for an upstream lockfile fix, then update your installation (Docker: pull a rebuilt image; recreating the same image restores the same dependencies)
+  6. Fix the Relay plugin configuration shown under NeMo Relay Plugins.
 
   Tip: run 'hermes doctor --fix' to auto-fix what's possible.
 
