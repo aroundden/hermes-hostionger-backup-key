@@ -10,14 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2026-12-30T15:33:08.791854+09:00
+    Next run:  2026-12-30T16:32:19.295598+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-30T15:18:08.791854+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-30T15:15:19.439611+09:00)
-    Execution: completed  ecc9e074e0b04dcba36c6401f77466da
-    ⚠ The result was not delivered: Gmail report format invalid; delivery held without a fallback post. Check the target with `hermes cron status` or change it with `hermes cron edit a74bb2d8bc4c --deliver <target>`.
+    Last run:  2026-12-30T16:17:19.295598+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-30T16:11:14.857981+09:00)
+    Execution: completed  ab37673231df4b5eb8d740e45cf58025
     ⚠ Last failure at 2026-12-22T19:18:21.905345+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 387532s. Credentials are still valid. — recovered since
 
   a4642e1093eb [active]
@@ -68,14 +67,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2026-12-30T15:20:00+09:00
+    Next run:  2026-12-30T16:21:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2026-12-30T15:19:47.958103+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-30T15:19:00+09:00)
-    Execution: completed  82784d7348e84377b3b80e949223fded
+    Last run:  2026-12-30T16:20:48.048786+09:00  ok
+    Dispatch:  on time (scheduled 2026-12-30T16:20:00+09:00)
+    Execution: completed  7950d9f7a09e4cd6b723f48dc551a553
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
