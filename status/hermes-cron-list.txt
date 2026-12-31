@@ -10,28 +10,28 @@ exit_code=0
     Name:      Hermes GitHub sanitized backup
     Schedule:  every 60m
     Repeat:    ∞
-    Next run:  2027-01-01T06:01:14.969732+09:00
+    Next run:  2027-01-01T07:02:15.089962+09:00
     Deliver:   local
     Script:    hermes_github_backup.py
     Mode:      no-agent (script stdout delivered directly)
-    Last run:  2027-01-01T04:01:02.962478+09:00  ok
-    Dispatch:  on time (scheduled 2027-01-01T05:01:02.962478+09:00)
-    Execution: running  c2bd7e2df31447ddab2937c153e34793
+    Last run:  2027-01-01T05:02:01.508048+09:00  ok
+    Dispatch:  on time (scheduled 2027-01-01T06:02:01.508048+09:00)
+    Execution: running  83a412807ccf4548ad9a6154560d123d
     ⚠ Last failure at 2026-12-16T14:09:01.546537+09:00: Gateway shutdown (post-interrupt) killed the job's tool subprocess before the run finished. — recovered since
 
   9ebf43990561 [active]
     Name:      TickTick 에이전트 프로젝트 자동 실행
     Schedule:  every 30m
     Repeat:    ∞
-    Next run:  2027-01-01T05:25:15.816512+09:00
+    Next run:  2027-01-01T06:27:15.835051+09:00
     Deliver:   slack:C0BM6HMVDQB
     Skills:    ticktick-operations, specialist-orchestration, task-board-agent-orchestration, ticktick-automation-reporting, den-output-contract, content-operations-briefings
     Monitor:   ticktick_agent_project_monitor.py (agent runs only on output change)
     Changed:   2026-10-13T01:17:59.380957+09:00
     Workdir:   /Users/insideden/.hermes
-    Last run:  2027-01-01T04:55:15.816512+09:00  ok
-    Dispatch:  on time (scheduled 2027-01-01T04:54:15.847943+09:00)
-    Execution: completed  3c0b17385baf465fa1c3c65efa9c4792
+    Last run:  2027-01-01T05:57:15.835051+09:00  ok
+    Dispatch:  on time (scheduled 2027-01-01T05:56:15.795471+09:00)
+    Execution: completed  378cfb7905b94d3691bc464ad04762db
     ⚠ Last failure at 2026-12-21T22:30:24.517974+09:00: Script exited with code 1 — recovered since
 
   72963b1a5e65 [active]
@@ -64,14 +64,14 @@ exit_code=0
     Name:      TickTick Member Worklog 마감순 정렬
     Schedule:  0 6 * * *
     Repeat:    ∞
-    Next run:  2027-01-01T06:00:00+09:00
+    Next run:  2027-01-02T06:00:00+09:00
     Deliver:   local
     Script:    ticktick_worklog_deadline_sort.py
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/den/scripts
-    Last run:  2026-12-31T06:00:20.566321+09:00  ok
-    Dispatch:  on time (scheduled 2026-12-31T06:00:00+09:00)
-    Execution: completed  df473e39f9c747a8b8958b6a6f148086
+    Last run:  2027-01-01T06:00:20.227021+09:00  ok
+    Dispatch:  on time (scheduled 2027-01-01T06:00:00+09:00)
+    Execution: completed  c20d1bc09ada4e6784cb6b9b70d5c413
     ⚠ Last failure at 2026-12-30T06:00:52.994235+09:00: Script exited with code 1 — recovered since
 
   895a3b5fe3f6 [paused]
