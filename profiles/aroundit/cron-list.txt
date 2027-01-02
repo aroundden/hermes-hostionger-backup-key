@@ -10,13 +10,13 @@ exit_code=0
     Name:      gmail-auto-draft-replies
     Schedule:  every 15m
     Repeat:    ∞
-    Next run:  2027-01-02T13:36:49.465913+09:00
+    Next run:  2027-01-02T14:48:39.357978+09:00
     Deliver:   slack:C0BHVB49WH5
     Skills:    gmail-workflow-automation, google-workspace, ticktick-operations, den-output-contract
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2027-01-02T13:21:49.465913+09:00  ok
-    Dispatch:  on time (scheduled 2027-01-02T13:18:39.444881+09:00)
-    Execution: completed  8ee46f6cb2604a00ac0c4fe3d496df2e
+    Last run:  2027-01-02T14:33:39.357978+09:00  ok
+    Dispatch:  on time (scheduled 2027-01-02T14:30:31.315399+09:00)
+    Execution: completed  13f29019952649b1a209cc755f4f1f76
     ⚠ The result was not delivered: Gmail report format invalid; delivery held without a fallback post. Check the target with `hermes cron status` or change it with `hermes cron edit a74bb2d8bc4c --deliver <target>`.
     ⚠ Last failure at 2026-12-22T19:18:21.905345+09:00: RuntimeError: Codex provider quota exhausted (429); retry after 387532s. Credentials are still valid. — recovered since
 
@@ -68,14 +68,14 @@ exit_code=0
     Name:      Gmail 수신 큐 → 기존 초안 작업 깨우기
     Schedule:  * * * * *
     Repeat:    ∞
-    Next run:  2027-01-02T13:37:00+09:00
+    Next run:  2027-01-02T14:38:00+09:00
     Deliver:   local
     Script:    gmail_event_bridge_once.sh
     Mode:      no-agent (script stdout delivered directly)
     Workdir:   /Users/insideden/.hermes/profiles/aroundit/scripts
-    Last run:  2027-01-02T13:36:22.763169+09:00  ok
-    Dispatch:  on time (scheduled 2027-01-02T13:36:00+09:00)
-    Execution: completed  54b8575b00c74262bba594d085a271e7
+    Last run:  2027-01-02T14:37:22.484414+09:00  ok
+    Dispatch:  on time (scheduled 2027-01-02T14:37:00+09:00)
+    Execution: completed  d198303c2fb04f55bc3a5dcd598b5109
     ⚠ Last failure at 2026-10-26T01:42:24.078674+09:00: Script exited with code 1 — recovered since
 
   976238def7f6 [paused]
